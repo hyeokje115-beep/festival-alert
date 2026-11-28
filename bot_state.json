@@ -6,7 +6,7 @@
       "at": "2026-09-26 22:27:30"
     }
   },
-  "last_scan_at": "2026-11-28 22:33:18",
+  "last_scan_at": "2026-11-29 02:25:43",
   "last_inbox_at": "2026-11-28 22:19:34",
   "commands_set": true,
   "last_inbox": {
@@ -15,24 +15,24 @@
     "commands": 0,
     "errors": 0
   },
-  "updated_at": "2026-11-28 22:33:18",
+  "updated_at": "2026-11-29 02:25:43",
   "last_scan": {
-    "at": "2026-11-28 22:33:18",
-    "elapsed": 224.5,
+    "at": "2026-11-29 02:25:43",
+    "elapsed": 482.4,
     "sites_total": 43,
     "sites_ok": 42,
     "sites_fail": [
-      "한국문화예술교육진흥원 — 페이지 로딩 시간 초과 (30s)"
+      "포털사이트 공모(목록) — 페이지 로딩 시간 초과 (30s)"
     ],
     "disabled": [],
     "selector_fixed": [],
-    "new_rows": 0,
+    "new_rows": 80,
     "seeded": 0,
-    "candidates": 0,
-    "gemini_calls": 0,
+    "candidates": 8,
+    "gemini_calls": 10,
     "gemini_errors": 0,
     "feedback_blocked": 0,
-    "alerts": 0,
+    "alerts": 8,
     "reviewed": 0,
     "deferred": 0,
     "send_errors": [],
