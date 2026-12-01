@@ -6,7 +6,7 @@
       "at": "2026-09-26 22:27:30"
     }
   },
-  "last_scan_at": "2026-12-01 22:43:21",
+  "last_scan_at": "2026-12-02 08:07:50",
   "last_inbox_at": "2026-12-01 20:02:10",
   "commands_set": true,
   "last_inbox": {
@@ -15,22 +15,22 @@
     "commands": 0,
     "errors": 0
   },
-  "updated_at": "2026-12-01 22:43:21",
+  "updated_at": "2026-12-02 08:07:50",
   "last_scan": {
-    "at": "2026-12-01 22:43:21",
-    "elapsed": 297.7,
+    "at": "2026-12-02 08:07:50",
+    "elapsed": 438.7,
     "sites_total": 43,
     "sites_ok": 43,
     "sites_fail": [],
     "disabled": [],
     "selector_fixed": [],
-    "new_rows": 11,
+    "new_rows": 84,
     "seeded": 0,
-    "candidates": 3,
-    "gemini_calls": 5,
+    "candidates": 16,
+    "gemini_calls": 19,
     "gemini_errors": 0,
     "feedback_blocked": 0,
-    "alerts": 2,
+    "alerts": 5,
     "reviewed": 0,
     "deferred": 0,
     "send_errors": [],
