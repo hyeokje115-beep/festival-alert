@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05 22:43:53",
+  "updated_at": "2026-12-06 02:45:25",
   "alerts": {
     "-5198533799:712": {
       "key": "u:71f1896f10fce5857076",
@@ -3168,6 +3168,42 @@
       "ai_reason": "창작공간 입주예술가 모집 공고로 예술인을 대상으로 하는 공모 성격이 명확함.",
       "ai_confidence": 0.95,
       "sent_at": "2026-12-05 14:41:24",
+      "votes": {}
+    },
+    "-5198533799:1128": {
+      "key": "u:e17be50c3e2d25897478",
+      "site_id": "ncas_or_kr_4207b8",
+      "site_name": "국립아시아문화전당_공모",
+      "title": "- 문화도시 울산 조성사업 - 「예술공장 성남」4기 입주 예술인 모집 공모(11/25~12/11) 상세보기",
+      "url": "https://www.uctf.or.kr/board/notice/view/202411337731#",
+      "deadline": "2026-12-11",
+      "ai_reason": "예술공장 성남 4기 입주 예술인 모집 공고로 접수 기간이 명시되어 있음.",
+      "ai_confidence": 0.75,
+      "sent_at": "2026-12-06 02:45:23",
+      "votes": {}
+    },
+    "-5198533799:1129": {
+      "key": "u:4de1f8f3cc910083820a",
+      "site_id": "momo365_net_128bd4",
+      "site_name": "지원정보 조회 문화사업지원플랫폼 모모365",
+      "title": "- 문화도시 울산 조성사업 - 「예술공장 성남」4기 입주 예술인 모집 공모",
+      "url": "https://www.momo365.net/Support?cd=support&ViewType=detail&seq=180019",
+      "deadline": "2026-12-11",
+      "ai_reason": "예술공장 성남 입주 예술인 모집 공고로, 신청 주체가 예술인이며 접수 기간이 명시되어 있음.",
+      "ai_confidence": 0.95,
+      "sent_at": "2026-12-06 02:45:24",
+      "votes": {}
+    },
+    "-5198533799:1130": {
+      "key": "u:58754fc6e84f7d3238f2",
+      "site_id": "thearts_arko_or_kr_e4c473",
+      "site_name": "아르코 통합플랫폼 공모",
+      "title": "아트누리 울산문화관광재단 전체 문화도시 울산 조성사업 - 「예술공장 성남」4기 입주 예술인 모집 공모 2026.11.25 - 2026.12.11 울산 전체",
+      "url": "https://artnuri.or.kr/crawler/info/view.do?seNo=001&key=2301170002&docid=UCTF_NOTICE_20261126044227001",
+      "deadline": "2026-12-11",
+      "ai_reason": "예술공장 성남 입주 예술인 모집 공고로, 신청 주체가 예술인이며 접수 기간이 명확함.",
+      "ai_confidence": 0.95,
+      "sent_at": "2026-12-06 02:45:25",
       "votes": {}
     }
   },
