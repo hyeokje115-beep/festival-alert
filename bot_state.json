@@ -6,7 +6,7 @@
       "at": "2026-09-26 22:27:30"
     }
   },
-  "last_scan_at": "2026-12-06 22:56:49",
+  "last_scan_at": "2026-12-07 02:44:22",
   "last_inbox_at": "2026-12-06 19:46:15",
   "commands_set": true,
   "last_inbox": {
@@ -15,24 +15,22 @@
     "commands": 0,
     "errors": 0
   },
-  "updated_at": "2026-12-06 22:56:49",
+  "updated_at": "2026-12-07 02:44:22",
   "last_scan": {
-    "at": "2026-12-06 22:56:49",
-    "elapsed": 266.4,
+    "at": "2026-12-07 02:44:22",
+    "elapsed": 472.3,
     "sites_total": 43,
-    "sites_ok": 42,
-    "sites_fail": [
-      "대전문화재단 — 페이지 로딩 시간 초과 (30s)"
-    ],
+    "sites_ok": 43,
+    "sites_fail": [],
     "disabled": [],
     "selector_fixed": [],
-    "new_rows": 0,
+    "new_rows": 80,
     "seeded": 0,
-    "candidates": 0,
-    "gemini_calls": 0,
+    "candidates": 11,
+    "gemini_calls": 15,
     "gemini_errors": 0,
     "feedback_blocked": 0,
-    "alerts": 0,
+    "alerts": 1,
     "reviewed": 0,
     "deferred": 0,
     "send_errors": [],

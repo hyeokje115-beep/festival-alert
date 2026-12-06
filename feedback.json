@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06 22:56:49",
+  "updated_at": "2026-12-07 02:44:22",
   "alerts": {
     "-5198533799:720": {
       "key": "u:b61480221c03f4eb0856",
@@ -3168,6 +3168,18 @@
       "ai_reason": "예술공장 성남 입주 예술인 모집 공고로, 신청 주체가 예술인이며 접수 기간이 명확함.",
       "ai_confidence": 0.95,
       "sent_at": "2026-12-06 02:45:25",
+      "votes": {}
+    },
+    "-5198533799:1134": {
+      "key": "u:0fc031993b1bdc1b1824",
+      "site_id": "culture_go_kr_42d609",
+      "site_name": "누려요 문화혜택 문화지원사업 캘린더(목록)",
+      "title": "[빈집 예술공간] 2027년 「빈집 예술공간 1층 전시실」 대관전시 공고 지원대상 예술인,기업·단체",
+      "url": "https://www.culture.go.kr/portal/cltBnf/cltSup/view.do?viewTp=3&rcrtSn=256861&indRow=56&menuNo=200104&yearmonth=&weekju=&selectType=&sWord=",
+      "deadline": "",
+      "ai_reason": "전시공간 대관전시 공고로 예술인 및 단체를 대상으로 하는 공모 성격이 명확함.",
+      "ai_confidence": 0.75,
+      "sent_at": "2026-12-07 02:44:22",
       "votes": {}
     }
   },
