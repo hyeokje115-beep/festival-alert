@@ -6,7 +6,7 @@
       "at": "2026-09-26 22:27:30"
     }
   },
-  "last_scan_at": "2026-12-08 01:13:13",
+  "last_scan_at": "2026-12-08 07:31:32",
   "last_inbox_at": "2026-12-07 18:05:21",
   "commands_set": true,
   "last_inbox": {
@@ -15,24 +15,24 @@
     "commands": 0,
     "errors": 0
   },
-  "updated_at": "2026-12-08 01:13:13",
+  "updated_at": "2026-12-08 07:31:32",
   "last_scan": {
-    "at": "2026-12-08 01:13:13",
-    "elapsed": 662.3,
+    "at": "2026-12-08 07:31:32",
+    "elapsed": 507.0,
     "sites_total": 43,
     "sites_ok": 43,
     "sites_fail": [],
     "disabled": [],
     "selector_fixed": [],
-    "new_rows": 89,
+    "new_rows": 22,
     "seeded": 0,
-    "candidates": 18,
-    "gemini_calls": 40,
-    "gemini_errors": 6,
+    "candidates": 21,
+    "gemini_calls": 23,
+    "gemini_errors": 0,
     "feedback_blocked": 0,
-    "alerts": 0,
+    "alerts": 6,
     "reviewed": 0,
-    "deferred": 18,
+    "deferred": 0,
     "send_errors": [],
     "inbox": {
       "updates": 0,
@@ -44,7 +44,7 @@
     "dry_run": false,
     "moved_kr": [],
     "runner": "github",
-    "gemini_last_error": "Gemini 서버 오류(503)"
+    "gemini_last_error": ""
   },
   "defer_fail_counts": {
     "u:fbc757732e8c6a823eab": 1,
@@ -73,25 +73,7 @@
     "u:0c5ba8baa0fea8e6a2f0": 1,
     "u:3cf32978821c95afda9f": 1,
     "u:b7abcb4afd39c4ff0bec": 1,
-    "u:d0f68eebaad47ac321c2": 1,
-    "u:b0bbe16e83b1b3d39ef6": 1,
-    "u:7938854310b4b7a11285": 1,
-    "u:a639998cda324a37e67a": 1,
-    "u:e3909c9f52831f2fc295": 1,
-    "u:e6dd0586a807329a5571": 1,
-    "u:e4eef0985fcfe2801b47": 1,
-    "u:b9981bd2e3d508071022": 1,
-    "u:071fac0bb66027928d26": 1,
-    "u:41d329e54c11b6849205": 1,
-    "u:022ac727ef5795b1a930": 1,
-    "u:c3d0f1105dc2a6851df5": 1,
-    "u:86777df8b79bfbd5146f": 1,
-    "u:3d086d30a0c58b1a31a4": 1,
-    "u:76bd79e7733b0b928b5a": 1,
-    "u:7ad001122250e8f23be5": 1,
-    "u:99e7e85ce3bab96f2855": 1,
-    "u:310bf39c1a6ffeb52288": 1,
-    "u:ea18890e89528f00a73f": 1
+    "u:d0f68eebaad47ac321c2": 1
   },
   "commands_version": 2
 }
