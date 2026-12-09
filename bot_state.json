@@ -6,7 +6,7 @@
       "at": "2026-09-26 22:27:30"
     }
   },
-  "last_scan_at": "2026-12-09 00:58:53",
+  "last_scan_at": "2026-12-09 18:03:20",
   "last_inbox_at": "2026-12-09 13:32:04",
   "commands_set": true,
   "last_inbox": {
@@ -15,24 +15,26 @@
     "commands": 0,
     "errors": 0
   },
-  "updated_at": "2026-12-09 13:32:04",
+  "updated_at": "2026-12-09 18:03:20",
   "last_scan": {
-    "at": "2026-12-09 00:58:53",
-    "elapsed": 576.9,
+    "at": "2026-12-09 18:03:20",
+    "elapsed": 328.6,
     "sites_total": 43,
-    "sites_ok": 43,
-    "sites_fail": [],
+    "sites_ok": 42,
+    "sites_fail": [
+      "대전문화재단 — 페이지 로딩 시간 초과 (30s)"
+    ],
     "disabled": [],
     "selector_fixed": [],
-    "new_rows": 39,
+    "new_rows": 15,
     "seeded": 0,
-    "candidates": 6,
-    "gemini_calls": 27,
-    "gemini_errors": 2,
+    "candidates": 5,
+    "gemini_calls": 7,
+    "gemini_errors": 0,
     "feedback_blocked": 0,
-    "alerts": 0,
+    "alerts": 2,
     "reviewed": 0,
-    "deferred": 2,
+    "deferred": 0,
     "send_errors": [],
     "inbox": {
       "updates": 0,
@@ -44,7 +46,7 @@
     "dry_run": false,
     "moved_kr": [],
     "runner": "github",
-    "gemini_last_error": "Gemini 서버 오류(503)"
+    "gemini_last_error": ""
   },
   "defer_fail_counts": {
     "u:fbc757732e8c6a823eab": 1,
