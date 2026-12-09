@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09 18:03:20",
+  "updated_at": "2026-12-10 03:25:08",
   "alerts": {
     "-5198533799:758": {
       "key": "u:73e9cca8c2682e542a57",
@@ -3084,6 +3084,66 @@
       "ai_reason": "대전문화재단 2027년 예술지원사업 정기공모로 예술인 및 단체를 대상으로 창작 및 공연 지원 신청을 받고 있음.",
       "ai_confidence": 0.95,
       "sent_at": "2026-12-09 18:03:20",
+      "votes": {}
+    },
+    "-5198533799:1157": {
+      "key": "u:e0f9a8dec42327726290",
+      "site_id": "thearts_arko_or_kr_077764",
+      "site_name": "아르코 통합플랫폼 공모",
+      "title": "아트누리 고양문화재단 연극 음악 무용 + 2027년 고양상주단체 공모 안내 2026.11.16 - 2026.12.15 경기 단체",
+      "url": "https://artnuri.or.kr/crawler/info/view.do?seNo=001&key=2301170002&docid=S66172",
+      "deadline": "2026-12-15",
+      "ai_reason": "고양문화재단 상주단체 공모로 공연단체 대상의 지원사업이며 접수 기간이 명확함.",
+      "ai_confidence": 0.95,
+      "sent_at": "2026-12-10 03:25:04",
+      "votes": {}
+    },
+    "-5198533799:1158": {
+      "key": "u:cb57b568a14d87434055",
+      "site_id": "momo365_net_128bd4",
+      "site_name": "지원정보 조회 문화사업지원플랫폼 모모365",
+      "title": "[공고] 2027년도 씨어터링크 지원사업 공연예술단체 공모 공고",
+      "url": "https://www.momo365.net/Support?cd=support&ViewType=detail&seq=179890",
+      "deadline": "2026-12-15",
+      "ai_reason": "2027년도 씨어터링크 지원사업 공연예술단체 공모 공고로 신청 주체와 접수 마감일이 명확함.",
+      "ai_confidence": 0.95,
+      "sent_at": "2026-12-10 03:25:05",
+      "votes": {}
+    },
+    "-5198533799:1159": {
+      "key": "u:b73568d23d0c9be335e0",
+      "site_id": "acc_go_kr_993369",
+      "site_name": "국립아시아문화전당_공지",
+      "title": "ACC 판소리 연작 [적벽-붉은 강] 출연진(소리꾼/무용수) 모집 공고",
+      "url": "https://www.acc.go.kr/main/board/board.do?PID=0701&boardID=NOTICE&action=Read&idx=2942&searchType=all&searchText=&pageIndex=1",
+      "deadline": "2026-12-15",
+      "ai_reason": "국립아시아문화전당 창·제작 공연 출연진(소리꾼/무용수) 공개 모집 공고로 신청 주체와 기간이 명확함.",
+      "ai_confidence": 0.95,
+      "sent_at": "2026-12-10 03:25:06",
+      "votes": {}
+    },
+    "-5198533799:1160": {
+      "key": "u:b8f9fd5b375558f5a8ba",
+      "site_id": "ncas_or_kr_4207b8",
+      "site_name": "국립아시아문화전당_공모",
+      "title": "[공고] 2027년도 씨어터링크 지원사업 공연예술단체 공모 공고(11/27~12/15) 상세보기",
+      "url": "https://bscf.or.kr/view.do?pageIndex=1&pgMode=show&sv=&sw=&no=1010&nowUrl=%2Fview.do%3Fno%3D1010&siteId=SITE003&pbancSn=2459&_csrf=6509f4f3-037d-4b13-b3eb-d88175d0fa5e",
+      "deadline": "2026-12-15",
+      "ai_reason": "공연예술단체를 대상으로 하는 지원사업 공모로 접수 기간이 명확함.",
+      "ai_confidence": 1.0,
+      "sent_at": "2026-12-10 03:25:07",
+      "votes": {}
+    },
+    "-5198533799:1161": {
+      "key": "u:250d8446743ff63f6524",
+      "site_id": "thearts_arko_or_kr_e4c473",
+      "site_name": "아르코 통합플랫폼 공모",
+      "title": "아트누리 제천문화재단 전체 2027년도 지역문화예술단체 통합지원사업 모집공고 2026.12.08 - 2026.12.22 충북 전체",
+      "url": "https://artnuri.or.kr/crawler/info/view.do?seNo=001&key=2301170002&docid=S66547",
+      "deadline": "2026-12-22",
+      "ai_reason": "지역문화예술단체를 대상으로 하는 창작지원사업 모집공고로 접수 기간이 명확함.",
+      "ai_confidence": 0.95,
+      "sent_at": "2026-12-10 03:25:08",
       "votes": {}
     }
   },
