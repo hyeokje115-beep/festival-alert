@@ -6,7 +6,7 @@
       "at": "2026-09-26 22:27:30"
     }
   },
-  "last_scan_at": "2026-12-10 21:41:32",
+  "last_scan_at": "2026-12-11 05:09:38",
   "last_inbox_at": "2026-12-10 16:42:55",
   "commands_set": true,
   "last_inbox": {
@@ -15,35 +15,26 @@
     "commands": 0,
     "errors": 0
   },
-  "updated_at": "2026-12-10 21:41:32",
+  "updated_at": "2026-12-11 05:09:38",
   "last_scan": {
-    "at": "2026-12-10 21:41:32",
-    "elapsed": 871.5,
+    "at": "2026-12-11 05:09:38",
+    "elapsed": 399.3,
     "sites_total": 43,
-    "sites_ok": 33,
+    "sites_ok": 42,
     "sites_fail": [
-      "광주문화재단 — 페이지 로딩 시간 초과 (30s)",
-      "나주문화재단 — 페이지 로딩 시간 초과 (30s)",
-      "담양문화재단 — 페이지 로딩 시간 초과 (30s)",
-      "순천문화재단_공모게시판 — 페이지 로딩 시간 초과 (30s)",
-      "khs.go.kr 공지사항 목록- 국가유산청 — 페이지 로딩 시간 초과 (30s)",
-      "누려요 문화혜택 문화지원사업 캘린더(목록) — 페이지 로딩 시간 초과 (30s)",
-      "국립국악원 공지사항(목록) — 페이지 로딩 시간 초과 (30s)",
-      "국립무형유산원 소식/참여 — 페이지 로딩 시간 초과 (30s)",
-      "대전문화재단 — 페이지 로딩 시간 초과 (30s)",
-      "누려요 문화혜택 문화지원사업 캘린더(목록) — 페이지 로딩 시간 초과 (30s)"
+      "대전문화재단 — 페이지 로딩 시간 초과 (30s)"
     ],
     "disabled": [],
     "selector_fixed": [],
-    "new_rows": 11,
+    "new_rows": 89,
     "seeded": 0,
-    "candidates": 4,
-    "gemini_calls": 28,
-    "gemini_errors": 4,
+    "candidates": 17,
+    "gemini_calls": 19,
+    "gemini_errors": 0,
     "feedback_blocked": 0,
-    "alerts": 0,
+    "alerts": 10,
     "reviewed": 0,
-    "deferred": 4,
+    "deferred": 0,
     "send_errors": [],
     "inbox": {
       "updates": 0,
@@ -55,7 +46,7 @@
     "dry_run": false,
     "moved_kr": [],
     "runner": "github",
-    "gemini_last_error": "Gemini 서버 오류(503)"
+    "gemini_last_error": ""
   },
   "defer_fail_counts": {
     "u:fbc757732e8c6a823eab": 1,
@@ -86,11 +77,7 @@
     "u:b7abcb4afd39c4ff0bec": 1,
     "u:d0f68eebaad47ac321c2": 1,
     "u:aabd0b4b4afd6f53908a": 1,
-    "u:2a2a6bcd1a48ff4310c6": 1,
-    "u:d601dbeb62ff8a543f44": 1,
-    "u:e2a9fda4bfa331bc0a81": 1,
-    "u:e12e48d700415f3acf9e": 1,
-    "t:5cfc06edeb1d091fe3e2": 1
+    "u:2a2a6bcd1a48ff4310c6": 1
   },
   "commands_version": 2
 }
