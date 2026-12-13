@@ -1,31 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13 19:13:53",
+  "updated_at": "2026-12-13 20:11:54",
   "alerts": {
-    "-5198533799:795": {
-      "key": "u:ef83df2fac488a28e15f",
-      "site_id": "thearts_arko_or_kr_077764",
-      "site_name": "아르코 통합플랫폼 공모",
-      "title": "아트누리 포항문화재단 연극 뮤지컬 무용 + 2026년 포항국제불빛축제 <나이트카니발 불빛 퍼레이드> 참여단체 추가 모집 공고 2026.10.14 - 2026.11.01 경북 단체",
-      "url": "https://artnuri.or.kr/crawler/info/view.do?seNo=001&key=2301170002&docid=PHCF_NOTICE_20261028020803001",
-      "deadline": "2026-11-01",
-      "ai_reason": "포항국제불빛축제 퍼레이드 참여단체 추가 모집 공고로, 신청 주체가 단체이며 접수 기간이 명확함.",
-      "ai_confidence": 0.95,
-      "sent_at": "2026-10-29 12:55:56",
-      "votes": {}
-    },
-    "-5198533799:797": {
-      "key": "u:ed293e53a8f63cbe0a47",
-      "site_id": "momo365_net_128bd4",
-      "site_name": "지원정보 조회 문화사업지원플랫폼 모모365",
-      "title": "2026년 경기창작캠퍼스 공공갤러리 전시공간 지원 공모",
-      "url": "https://www.momo365.net/Support?cd=support&ViewType=detail&seq=179010",
-      "deadline": "2026-11-15",
-      "ai_reason": "경기창작캠퍼스 공공갤러리 전시공간 지원 공모로 예술가 대상 모집이 명확하며 접수 기간이 유효함.",
-      "ai_confidence": 0.95,
-      "sent_at": "2026-10-29 20:08:55",
-      "votes": {}
-    },
     "-5198533799:799": {
       "key": "u:6750a9f005068eba3401",
       "site_id": "culture_go_kr_42d609",
