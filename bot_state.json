@@ -6,7 +6,7 @@
       "at": "2026-09-26 22:27:30"
     }
   },
-  "last_scan_at": "2026-12-15 06:42:30",
+  "last_scan_at": "2026-12-16 03:05:03",
   "last_inbox_at": "2026-12-15 22:04:30",
   "commands_set": true,
   "last_inbox": {
@@ -15,25 +15,25 @@
     "commands": 0,
     "errors": 0
   },
-  "updated_at": "2026-12-15 22:04:30",
+  "updated_at": "2026-12-16 03:05:04",
   "last_scan": {
-    "at": "2026-12-15 06:42:30",
-    "elapsed": 323.7,
+    "at": "2026-12-16 03:05:03",
+    "elapsed": 657.5,
     "sites_total": 43,
     "sites_ok": 41,
     "sites_fail": [
-      "광주문화재단 — HTTP 500",
+      "포털사이트 공모(목록) — 페이지 로딩 시간 초과 (30s)",
       "대전문화재단 — 페이지 로딩 시간 초과 (30s)"
     ],
     "disabled": [],
     "selector_fixed": [],
-    "new_rows": 44,
+    "new_rows": 94,
     "seeded": 0,
-    "candidates": 5,
-    "gemini_calls": 7,
+    "candidates": 21,
+    "gemini_calls": 26,
     "gemini_errors": 0,
     "feedback_blocked": 0,
-    "alerts": 3,
+    "alerts": 15,
     "reviewed": 0,
     "deferred": 0,
     "send_errors": [],
