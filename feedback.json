@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16 15:28:44",
+  "updated_at": "2026-12-16 19:51:02",
   "alerts": {
-    "-5198533799:838": {
-      "key": "u:d946dcfb696f30d45823",
-      "site_id": "thearts_arko_or_kr_077764",
-      "site_name": "아르코 통합플랫폼 공모",
-      "title": "아트누리 여주세종문화관광재단 연극 뮤지컬 무용 + 2026년 지역문화예술 홍보 버스킹 공연자 모집공고 2026.10.29 - 2026.11.04 경기 전체",
-      "url": "https://artnuri.or.kr/crawler/info/view.do?seNo=001&key=2301170002&docid=YJCF_NOTICE_20261030091007001",
-      "deadline": "2026-11-04",
-      "ai_reason": "지역문화예술 홍보 버스킹 공연자 모집 공고로, 신청 주체가 공연자이며 접수 기간이 명시되어 있음.",
-      "ai_confidence": 0.95,
-      "sent_at": "2026-11-01 12:50:48",
-      "votes": {}
-    },
     "-5198533799:842": {
       "key": "u:44826a0fcee9f40cfb82",
       "site_id": "culture_go_kr_42d609",
@@ -2988,6 +2976,18 @@
       "ai_reason": "전시콘텐츠 제공자를 모집하는 공모사업으로, 신청 주체와 분야가 명확함.",
       "ai_confidence": 0.95,
       "sent_at": "2026-12-16 09:43:44",
+      "votes": {}
+    },
+    "-5198533799:1226": {
+      "key": "u:65cbeb7306be4726af00",
+      "site_id": "momo365_net_128bd4",
+      "site_name": "지원정보 조회 문화사업지원플랫폼 모모365",
+      "title": "2027년 지역국립박물관 문화향연 「나의 박물관(MYSEUM) : 퓨전국악」 예술단체 후보군 모집 공고",
+      "url": "https://www.momo365.net/Support?cd=support&ViewType=detail&seq=181179",
+      "deadline": "2027-10-30",
+      "ai_reason": "국립박물관문화재단에서 주관하는 예술단체 후보군 모집 공고로 접수 기간이 명시되어 있음.",
+      "ai_confidence": 0.95,
+      "sent_at": "2026-12-16 19:51:01",
       "votes": {}
     }
   },
