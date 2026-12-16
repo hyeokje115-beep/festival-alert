@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16 03:05:04",
+  "updated_at": "2026-12-16 09:43:44",
   "alerts": {
     "-5198533799:838": {
       "key": "u:d946dcfb696f30d45823",
@@ -2964,6 +2964,30 @@
       "ai_reason": "전시실 정기대관 공고로 예술인 및 단체를 대상으로 하는 공모 성격이 명확함.",
       "ai_confidence": 0.75,
       "sent_at": "2026-12-16 03:05:03",
+      "votes": {}
+    },
+    "-5198533799:1224": {
+      "key": "u:c815bc8e5279497e0545",
+      "site_id": "gokams_or_kr_d04cce",
+      "site_name": "지원 신청 공모사업 안내",
+      "title": "2027 지역전시 유통지원 <유형1 전시콘텐츠-공간매칭 지원> 전시공간 공모",
+      "url": "https://www.gokams.or.kr/02_apply/introduction_view.aspx?Idx=2846&page=1&txtKeyword=&ddlKeyfield=45",
+      "deadline": "",
+      "ai_reason": "전시공간 운영단체를 대상으로 하는 전시콘텐츠-공간매칭 지원 공모사업으로 신청 주체와 분야가 명확함.",
+      "ai_confidence": 0.95,
+      "sent_at": "2026-12-16 09:43:43",
+      "votes": {}
+    },
+    "-5198533799:1225": {
+      "key": "u:f5f31a97c1dddb6423a6",
+      "site_id": "gokams_or_kr_d04cce",
+      "site_name": "지원 신청 공모사업 안내",
+      "title": "2027 지역전시 유통지원 <유형1 전시콘텐츠-공간매칭 지원> 전시콘텐츠 모집",
+      "url": "https://www.gokams.or.kr/02_apply/introduction_view.aspx?Idx=2845&page=1&txtKeyword=&ddlKeyfield=45",
+      "deadline": "",
+      "ai_reason": "전시콘텐츠 제공자를 모집하는 공모사업으로, 신청 주체와 분야가 명확함.",
+      "ai_confidence": 0.95,
+      "sent_at": "2026-12-16 09:43:44",
       "votes": {}
     }
   },

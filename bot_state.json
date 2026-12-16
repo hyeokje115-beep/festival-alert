@@ -6,7 +6,7 @@
       "at": "2026-09-26 22:27:30"
     }
   },
-  "last_scan_at": "2026-12-16 03:05:03",
+  "last_scan_at": "2026-12-16 09:43:44",
   "last_inbox_at": "2026-12-15 22:04:30",
   "commands_set": true,
   "last_inbox": {
@@ -15,25 +15,22 @@
     "commands": 0,
     "errors": 0
   },
-  "updated_at": "2026-12-16 03:05:04",
+  "updated_at": "2026-12-16 09:43:44",
   "last_scan": {
-    "at": "2026-12-16 03:05:03",
-    "elapsed": 657.5,
+    "at": "2026-12-16 09:43:44",
+    "elapsed": 226.8,
     "sites_total": 43,
-    "sites_ok": 41,
-    "sites_fail": [
-      "포털사이트 공모(목록) — 페이지 로딩 시간 초과 (30s)",
-      "대전문화재단 — 페이지 로딩 시간 초과 (30s)"
-    ],
+    "sites_ok": 43,
+    "sites_fail": [],
     "disabled": [],
     "selector_fixed": [],
-    "new_rows": 94,
+    "new_rows": 2,
     "seeded": 0,
-    "candidates": 21,
-    "gemini_calls": 26,
+    "candidates": 2,
+    "gemini_calls": 4,
     "gemini_errors": 0,
     "feedback_blocked": 0,
-    "alerts": 15,
+    "alerts": 2,
     "reviewed": 0,
     "deferred": 0,
     "send_errors": [],
