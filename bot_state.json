@@ -6,7 +6,7 @@
       "at": "2026-09-26 22:27:30"
     }
   },
-  "last_scan_at": "2026-12-17 00:41:12",
+  "last_scan_at": "2026-12-17 13:20:38",
   "last_inbox_at": "2026-12-17 12:28:45",
   "commands_set": true,
   "last_inbox": {
@@ -15,22 +15,28 @@
     "commands": 0,
     "errors": 0
   },
-  "updated_at": "2026-12-17 12:28:46",
+  "updated_at": "2026-12-17 13:20:38",
   "last_scan": {
-    "at": "2026-12-17 00:41:12",
-    "elapsed": 348.0,
+    "at": "2026-12-17 13:20:38",
+    "elapsed": 493.9,
     "sites_total": 43,
-    "sites_ok": 43,
-    "sites_fail": [],
+    "sites_ok": 38,
+    "sites_fail": [
+      "나주문화재단 — 페이지 로딩 시간 초과 (30s)",
+      "담양문화재단 — 페이지 로딩 시간 초과 (30s)",
+      "순천문화재단_타기관공모 — 페이지 로딩 시간 초과 (30s)",
+      "국립국악원 공지사항(목록) — 페이지 로딩 시간 초과 (30s)",
+      "누려요 문화혜택 문화지원사업 캘린더(목록) — 페이지 로딩 시간 초과 (30s)"
+    ],
     "disabled": [],
     "selector_fixed": [],
-    "new_rows": 80,
+    "new_rows": 5,
     "seeded": 0,
-    "candidates": 9,
-    "gemini_calls": 14,
+    "candidates": 0,
+    "gemini_calls": 0,
     "gemini_errors": 0,
     "feedback_blocked": 0,
-    "alerts": 3,
+    "alerts": 0,
     "reviewed": 0,
     "deferred": 0,
     "send_errors": [],
