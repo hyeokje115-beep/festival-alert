@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20 20:11:23",
+  "updated_at": "2026-12-21 00:12:44",
   "alerts": {
     "-5198533799:883": {
       "key": "u:aff3532cadafb69ecacf",
@@ -2892,6 +2892,18 @@
       "ai_reason": "지역문화예술단체 대상 통합지원사업 모집공고로, 신청 주체와 접수 기간이 명확함.",
       "ai_confidence": 0.95,
       "sent_at": "2026-12-20 12:13:40",
+      "votes": {}
+    },
+    "-5198533799:1272": {
+      "key": "u:365c9c6975aee6eece4a",
+      "site_id": "thearts_arko_or_kr_e4c473",
+      "site_name": "아르코 통합플랫폼 공모",
+      "title": "아트누리 제주문화예술재단 전체 2027년 제주문화예술재단 통합공모 1차 안내 2026.12.21 - 2027.01.11 제주 전체",
+      "url": "https://artnuri.or.kr/crawler/info/view.do?seNo=001&key=2301170002&docid=JFAC_NOTICE_20261218045455001",
+      "deadline": "2027-01-11",
+      "ai_reason": "제주문화예술재단 통합공모로 예술창작 및 공연 지원 등 예술가와 단체를 대상으로 하는 공모 사업임이 명확함.",
+      "ai_confidence": 0.95,
+      "sent_at": "2026-12-21 00:12:44",
       "votes": {}
     }
   },
