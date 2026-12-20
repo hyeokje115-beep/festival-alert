@@ -6,7 +6,7 @@
       "at": "2026-09-26 22:27:30"
     }
   },
-  "last_scan_at": "2026-12-20 12:13:40",
+  "last_scan_at": "2026-12-20 19:25:15",
   "last_inbox_at": "2026-12-20 14:42:40",
   "commands_set": true,
   "last_inbox": {
@@ -15,24 +15,22 @@
     "commands": 0,
     "errors": 0
   },
-  "updated_at": "2026-12-20 14:42:40",
+  "updated_at": "2026-12-20 19:25:15",
   "last_scan": {
-    "at": "2026-12-20 12:13:40",
-    "elapsed": 311.5,
+    "at": "2026-12-20 19:25:15",
+    "elapsed": 241.7,
     "sites_total": 43,
-    "sites_ok": 42,
-    "sites_fail": [
-      "지원정보 조회 문화사업지원플랫폼 모모365 — HTTP 504"
-    ],
+    "sites_ok": 43,
+    "sites_fail": [],
     "disabled": [],
     "selector_fixed": [],
-    "new_rows": 40,
+    "new_rows": 0,
     "seeded": 0,
-    "candidates": 3,
-    "gemini_calls": 5,
+    "candidates": 0,
+    "gemini_calls": 0,
     "gemini_errors": 0,
     "feedback_blocked": 0,
-    "alerts": 1,
+    "alerts": 0,
     "reviewed": 0,
     "deferred": 0,
     "send_errors": [],
