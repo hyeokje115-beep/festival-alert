@@ -18,7 +18,7 @@ Gemini API 를 REST(requests) 로 직접 호출한다 — SDK(google-generativea
   prefilter 통과 → 👎 동일 공고 차단 → Gemini → final_decision → 알림 / known_posts 기록
   Verdict.status : ok | feedback_block | skipped(API 키 없음) | budget(호출 상한) | error(API 오류)
                    error · budget 인 글은 main 이 known 에 기록하지 않고 다음 실행에서 다시 판정한다.
-                   (모든 모델이 404 면 Judge.exhausted=True → main 이 즉시 확인요청으로 전환)
+                   (모든 모델이 404 면 Judge.exhausted=True → main 이 즉시 일반 알림으로 전환)
 
 
 피드백 루프
@@ -51,7 +51,7 @@ import requests
 
 import config
 import prefilter
-from storage import (STATUS_AI_NO, STATUS_ALERTED, STATUS_EXPIRED, STATUS_LOW_CONF, VOTE_DOWN,
+from storage import (STATUS_AI_NO, STATUS_ALERTED, STATUS_EXPIRED, VOTE_DOWN,
                      FeedbackStore)
 
 
@@ -114,6 +114,7 @@ class Verdict:
 
 
 
+
 @dataclass
 class Decision:
     alert: bool
@@ -127,6 +128,7 @@ class Decision:
 
     def to_dict(self) -> dict:
         return asdict(self)
+
 
 
 
@@ -201,6 +203,7 @@ def _feedback_block(feedback: Optional[FeedbackStore]) -> str:
 
 
 
+
 def build_system_prompt(feedback: Optional[FeedbackStore] = None) -> str:
     return (_SYSTEM_TEMPLATE
             .replace("{reannounce_rule}", _REANNOUNCE_INCLUDE if ALERT_REANNOUNCE else _REANNOUNCE_EXCLUDE)
@@ -212,6 +215,7 @@ def build_system_prompt(feedback: Optional[FeedbackStore] = None) -> str:
 
 _HINT_RE = re.compile("|".join(map(re.escape, [
     "접수", "신청", "모집", "마감", "공모", "지원 대상", "지원대상", "참가 자격", "참가자격", "신청 자격", "신청자격", "제출"])))
+
 
 
 
@@ -236,6 +240,7 @@ def _excerpt(body: str, limit: Optional[int] = None) -> str:
         used += len(piece)
         last_end = e
     return body[:head_len] + ("\n…\n" + "\n…\n".join(pieces) if pieces else "\n…(이하 생략)")
+
 
 
 
@@ -268,6 +273,7 @@ def build_user_prompt(post: dict, body: str = "", extracted: Optional[dict] = No
 
 
 
+
 # ─────────────────────────────────────────────────────────────────────
 # 3. 피드백 차단
 # ─────────────────────────────────────────────────────────────────────
@@ -293,6 +299,7 @@ def _down_signatures(feedback: Optional[FeedbackStore]) -> dict[str, str]:
 
 
 
+
 def feedback_block_reason(post: dict, feedback: Optional[FeedbackStore], down_sigs: Optional[dict] = None) -> str:
     """👎 받은 게시글과 같은 key 또는 같은 제목 서명이면 차단 이유를, 아니면 '' 반환"""
     sigs = down_sigs if down_sigs is not None else _down_signatures(feedback)
@@ -305,6 +312,7 @@ def feedback_block_reason(post: dict, feedback: Optional[FeedbackStore], down_si
     if len(sig) >= 8 and sig in sigs:
         return f'가족이 👎 평가한 공고와 같은 제목: "{sigs[sig][:40]}"'
     return ""
+
 
 
 
@@ -372,6 +380,7 @@ def parse_verdict(text: str, model: str = "") -> Verdict:
 
 
 
+
 def _extract_text(data: dict) -> tuple[str, str]:
     cands = data.get("candidates") or []
     if not cands:
@@ -397,6 +406,7 @@ def _retry_delay(resp: requests.Response, msg: str) -> float:
         pass
     m = re.search(r"retry in ([\d.]+)\s*s", msg, re.I)
     return float(m.group(1)) + 1 if m else 20.0
+
 
 
 
@@ -558,6 +568,7 @@ class Judge:
 
 
 
+
 # ─────────────────────────────────────────────────────────────────────
 # 6. 최종 결정
 # ─────────────────────────────────────────────────────────────────────
@@ -580,9 +591,6 @@ def final_decision(post: dict, verdict: Verdict, extracted: Optional[dict] = Non
         return Decision(False, STATUS_EXPIRED, "AI 판정: 접수가 끝난 글", **common)
     if not verdict.is_call:
         return Decision(False, STATUS_AI_NO, verdict.reason, **common)
-    if verdict.confidence < min_conf:
-        return Decision(False, STATUS_LOW_CONF,
-                        f"확신 부족 {verdict.confidence:.0%} < {min_conf:.0%} — {verdict.reason}", **common)
     posted = str(post.get("posted_date") or "")
     if posted and not deadline and not always_open:
         try:
@@ -591,7 +599,12 @@ def final_decision(post: dict, verdict: Verdict, extracted: Optional[dict] = Non
             age = 0
         if age > MAX_POST_AGE_DAYS:
             return Decision(False, STATUS_STALE, f"게시 {age}일 경과 · 마감 정보 없음 → 보류", **common)
+    if verdict.confidence < min_conf:
+        # 신뢰도가 낮아도 확인 요청 대신 일반 알림으로 보낸다.
+        return Decision(True, STATUS_ALERTED,
+                        f"확신 낮음 {verdict.confidence:.0%} < {min_conf:.0%} — {verdict.reason} (일반 알림)", **common)
     return Decision(True, STATUS_ALERTED, verdict.reason, **common)
+
 
 
 
@@ -620,6 +633,7 @@ def _samples() -> list[tuple[str, str]]:
 
 
 
+
 def _print_verdict(v: Verdict, d: Optional[Decision] = None) -> None:
     mark = "✅ 공모" if v.is_call else "❌ 아님"
     print(f"  {mark}  확신 {v.confidence:.2f}  [{v.category} / {v.applicant or '-'}]  {v.reason}")
@@ -627,6 +641,7 @@ def _print_verdict(v: Verdict, d: Optional[Decision] = None) -> None:
           f"status={v.status}  model={v.model or '-'}")
     if d is not None:
         print(f"     → 최종: {'📢 알림 발송' if d.alert else '알림 안 함'} ({d.status}) {d.note}")
+
 
 
 
@@ -645,6 +660,7 @@ def _run_one(judge: Judge, title: str, body: str, *, url: str = "", posted: str 
 
 
 
+
 def _cmd_models() -> None:
     if not config.GEMINI_API_KEY:
         print("GEMINI_API_KEY 가 없습니다.")
@@ -659,6 +675,7 @@ def _cmd_models() -> None:
     for n in sorted(names):
         print(f"  {'* ' if n == (config.GEMINI_MODEL or DEFAULT_MODEL) else '  '}{n}")
     print(f"\n현재 설정: {config.GEMINI_MODEL or DEFAULT_MODEL}  대체: {', '.join(FALLBACK_MODELS)}")
+
 
 
 
