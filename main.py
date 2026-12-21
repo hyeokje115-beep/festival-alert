@@ -16,12 +16,13 @@ scan 흐름
   ③ 새 글: 1차 키워드 필터 → 교차 사이트 중복 → 본문 열람 → 마감 문구/마감일 확인 → 후보
   ④ 후보를 1차 점수 순으로 Gemini 판정 (호출 상한 초과분은 기록하지 않고 다음 실행에서 재판정)
   ⑤ 알림 발송(마감 임박 순, 최대 ALERT_MAX_PER_RUN) → 발송 즉시 known_posts · feedback 저장 (중복 알림 방지)
-  ⑥ 요약을 bot_state 에 기록 (/status) · 문제가 있으면 관리자에게 무음 요약
+  ⑥ 스캔 요약을 bot_state 에 기록 (/status · /summary) · 자동 요약은 기본 꺼짐
 
 
 옵션 환경변수
   DRY_RUN=1          알림 발송 · 파일 저장 없이 흐름만 확인 (Gemini 는 호출)
-  SCAN_SUMMARY       always | issues(기본) | never   — 스캔 요약을 관리자 채팅에 무음으로 보낼지
+  SCAN_SUMMARY       never(기본) | issues | always — 자동 스캔 요약 (관리자 채팅 무음)
+                      /summary 로 최신 요약 확인 · /summary on|off|issues 로 자동 설정
   SCAN_SITES         쉼표로 구분한 site id/이름 — 이 사이트만 스캔 (로컬 테스트)
   SCAN_RUNNER        kr = 한국 PC 러너: kr_only 사이트만 스캔 / 미설정 = GitHub 러너: kr_only 제외
   SKIP_INBOX=1       scan 앞의 명령·👍👎 처리 생략 (보조 러너가 텔레그램 오프셋을 건드리지 않도록)
@@ -42,7 +43,7 @@ import config
 import prefilter
 from commands import CommandHandler
 from judge import Judge, final_decision
-from storage import (STATUS_ALERTED, STATUS_EXPIRED, STATUS_LOW_CONF, STATUS_PREFILTER, STATUS_SEEDED, BotState,
+from storage import (STATUS_ALERTED, STATUS_EXPIRED, STATUS_PREFILTER, STATUS_SEEDED, BotState,
                      FeedbackStore, KnownPosts, Sites)
 from telegram_client import (TelegramClient, TelegramError, broadcast, esc, format_alert, handle_vote, send_alert,
                              strip_tags)
@@ -51,7 +52,7 @@ from telegram_client import (TelegramClient, TelegramError, broadcast, esc, form
 MODES = ("scan", "inbox", "check")
 STATUS_DUPLICATE = "duplicate"
 DRY_RUN = os.getenv("DRY_RUN", "").strip().lower() in ("1", "true", "yes", "y")
-SCAN_SUMMARY = os.getenv("SCAN_SUMMARY", "issues").strip().lower()
+SCAN_SUMMARY = os.getenv("SCAN_SUMMARY", "never").strip().lower()
 SCAN_SITES = [s.strip() for s in os.getenv("SCAN_SITES", "").split(",") if s.strip()]
 SCAN_RUNNER = os.getenv("SCAN_RUNNER", "").strip().lower()                        # "kr" = 한국 PC 러너
 SKIP_INBOX = os.getenv("SKIP_INBOX", "").strip().lower() in ("1", "true", "yes", "y")
@@ -71,6 +72,7 @@ def _is_connection_error(err: str) -> bool:
 
 def log(msg: str) -> None:
     print(f"[{config.now_kst().strftime('%H:%M:%S')}] {msg}", flush=True)
+
 
 
 
@@ -117,6 +119,7 @@ class Runtime:
 
 
 
+
 # ─────────────────────────────────────────────────────────────────────
 # 2. inbox — 명령 · 👍👎
 # ─────────────────────────────────────────────────────────────────────
@@ -127,9 +130,9 @@ def run_inbox(rt: Runtime) -> dict:
     handler = CommandHandler(client, rt.sites, rt.known, rt.feedback, rt.state, rt.scraper)
     try:
         client.delete_webhook()
-        if rt.state.get("commands_version") != 2:
+        if rt.state.get("commands_version") != 3:
             client.set_my_commands()
-            rt.state.set(commands_set=True, commands_version=2)
+            rt.state.set(commands_set=True, commands_version=3)
     except TelegramError as e:
         log(f"봇 초기화 경고: {e}")
 
@@ -177,6 +180,7 @@ def run_inbox(rt: Runtime) -> dict:
 
 
 
+
 # ─────────────────────────────────────────────────────────────────────
 # 3. scan
 # ─────────────────────────────────────────────────────────────────────
@@ -208,6 +212,7 @@ class Candidate:
 
 def _mark(rt: Runtime, site: dict, row: Any, status: str, reason: str) -> None:
     rt.known.mark(row.key, site_id=site["id"], title=row.title, url=row.url, status=status, reason=reason[:200])
+
 
 
 def _deadline5_posts(rt: Runtime) -> list[dict]:
@@ -376,7 +381,7 @@ def _summary_text(s: dict) -> str:
         f"🧾 <b>스캔 요약</b> {esc(str(s['at'])[:16])} · {s['elapsed']}초",
         f"사이트 {s['sites_ok']}/{s['sites_total']} · 새 글 {s['new_rows']} (첫 스캔 기록 {s['seeded']}) · 1차 통과 {s['candidates']}",
         f"Gemini {s['gemini_calls']}회 (오류 {s['gemini_errors']} · 👎차단 {s['feedback_blocked']}) · "
-        f"알림 {s['alerts']}건 · 확인요청 {s.get('reviewed', 0)}건 · 보류 {s['deferred']}",
+        f"알림 {s['alerts']}건 · 보류 {s['deferred']}",
     ]
     if s.get("gemini_last_error"):
         lines.append("🤖 Gemini 오류: " + esc(str(s["gemini_last_error"])[:160]))
@@ -400,6 +405,9 @@ def _summary_text(s: dict) -> str:
 def run_scan(rt: Runtime) -> int:
     t0 = time.monotonic()
     assert rt.client is not None
+    summary_setting = str(rt.state.get("scan_summary") or SCAN_SUMMARY).strip().lower()
+    if summary_setting not in ("always", "issues", "never"):
+        summary_setting = "never"
     problems = config.validate(need_telegram=True, need_gemini=True)
     if problems:
         msg = "설정 오류로 스캔 중단: " + " | ".join(problems)
@@ -452,8 +460,7 @@ def run_scan(rt: Runtime) -> int:
     # ── ④ Gemini 판정 (1차 점수 높은 것 · 최근 글 먼저)
     candidates.sort(key=lambda c: (c.pre.score, c.posted_date), reverse=True)
     to_alert: list[dict] = []
-    to_review: list[dict] = []                                    # 확신 부족 — 사람이 👍/👎 로 직접 판단
-    defer_max = int(getattr(config, "DEFER_MAX_RETRY", 3))         # 이 횟수 넘게 계속 실패하면 확인요청으로 전환
+    defer_max = int(getattr(config, "DEFER_MAX_RETRY", 3))         # 이 횟수 넘게 계속 실패하면 일반 알림
     fail_counts: dict = rt.state.get("defer_fail_counts", {}) or {}
     deferred = 0
     for c in candidates:
@@ -463,14 +470,14 @@ def run_scan(rt: Runtime) -> int:
         if v.status in ("error", "budget", "skipped"):
             n = int(fail_counts.get(c.row.key, 0)) + 1
             if v.status == "error" and getattr(judge, "exhausted", False):
-                n = max(n, defer_max)                             # 모델 자체가 없음 — 재시도 무의미, 이번 실행에서 확인요청
+                n = max(n, defer_max)                             # 모델 자체가 없음 — 재시도 무의미, 이번 실행에서 일반 알림
             if n >= defer_max:
                 fail_counts.pop(c.row.key, None)
                 post.update(ai_reason=f"AI 판정 실패 {n}회({v.status}: {v.reason[:60]}) — 1차 필터 근거: {c.pre.reason or '없음'}",
                             ai_confidence=0.0, category="", applicant="")
-                to_review.append(post)
-                _mark(rt, c.site, c.row, STATUS_LOW_CONF, f"판정 {n}회 연속 실패 → 확인요청 전환")
-                log(f"  🤔 확인 요청(판정 {n}회 실패, {v.status}): {c.row.title[:40]}")
+                _mark(rt, c.site, c.row, STATUS_ALERTED, f"판정 {n}회 연속 실패 → 일반 알림")
+                to_alert.append(post)
+                log(f"  📢 일반 알림(판정 {n}회 실패, {v.status}): {c.row.title[:40]}")
             else:
                 fail_counts[c.row.key] = n
                 deferred += 1
@@ -485,11 +492,7 @@ def run_scan(rt: Runtime) -> int:
             log(f"  📢 알림 예정: {c.row.title[:40]} ({v.confidence:.0%}) — {v.reason[:60]}")
         else:
             _mark(rt, c.site, c.row, dec.status, dec.note)
-            if dec.status == STATUS_LOW_CONF:
-                to_review.append(post)
-                log(f"  🤔 확인 요청(확신 {v.confidence:.0%}): {c.row.title[:40]} — {v.reason[:60]}")
-            else:
-                log(f"  – {dec.status}: {c.row.title[:40]} — {dec.note[:60]}")
+            log(f"  – {dec.status}: {c.row.title[:40]} — {dec.note[:60]}")
 
 
     rt.state.set(defer_fail_counts=fail_counts)                   # 다음 실행에서 이어서 카운트
@@ -529,26 +532,8 @@ def run_scan(rt: Runtime) -> int:
                 log(f"저장 실패: {e}")
 
 
-    # ── ⑤-보류 확신 부족 공고: '애매합니다, 확인해주세요' 로 발송 (👍/👎 는 기존 handle_vote 가 그대로 처리)
-    review_max = int(getattr(config, "REVIEW_MAX_PER_RUN", 5))
-    reviewed = 0
-    for post in to_review[:review_max]:
-        if DRY_RUN:
-            print("\n" + strip_tags(format_alert(post, review=True)) + "\n")
-            reviewed += 1
-            continue
-        r = send_alert(rt.client, post, rt.feedback, review=True)
-        send_errors += r["errors"]
-        if r["sent"]:
-            reviewed += 1
-            try:
-                rt.feedback.save()
-            except Exception as e:                                # noqa: BLE001
-                log(f"저장 실패: {e}")
-
-
-    # ── 공모 없음 알림 (실제 알림도, 확인요청도 하나도 없을 때만)
-    if not DRY_RUN and sent == 0 and reviewed == 0 and not deferred and SCAN_RUNNER != "kr":
+    # ── 공모 없음 알림 (실제 알림도 하나도 없을 때만)
+    if not DRY_RUN and sent == 0 and not deferred and SCAN_RUNNER != "kr":
         broadcast(
             rt.client,
             f"📭 <b>새 공모 없음</b>  {esc(config.now_kst_iso()[:16])}\n"
@@ -567,7 +552,7 @@ def run_scan(rt: Runtime) -> int:
         "sites_total": len(sites), "sites_ok": stat["sites_ok"], "sites_fail": fails, "disabled": disabled,
         "selector_fixed": selector_fixed, "new_rows": stat["new_rows"], "seeded": stat["seeded"],
         "candidates": len(candidates), "gemini_calls": judge.calls, "gemini_errors": judge.errors,
-        "feedback_blocked": judge.blocked, "alerts": sent, "reviewed": reviewed, "deferred": deferred,
+        "feedback_blocked": judge.blocked, "alerts": sent, "summary_setting": summary_setting, "deferred": deferred,
         "send_errors": send_errors, "inbox": inbox, "dry_run": DRY_RUN,
         "moved_kr": stat.get("moved_kr", []), "runner": SCAN_RUNNER or "github",
         "gemini_last_error": getattr(judge, "last_error", ""),
@@ -577,16 +562,17 @@ def run_scan(rt: Runtime) -> int:
 
 
     log(f"scan 완료 {summary['elapsed']}s: 사이트 {stat['sites_ok']}/{len(sites)} · 새 글 {stat['new_rows']} · "
-        f"후보 {len(candidates)} · Gemini {judge.calls}회(오류 {judge.errors}) · 알림 {sent} · 확인요청 {reviewed} · 보류 {deferred}"
+        f"후보 {len(candidates)} · Gemini {judge.calls}회(오류 {judge.errors}) · 알림 {sent} · 보류 {deferred}"
         + (f" · 실패 {len(fails)}" if fails else "") + (f" · 비활성 {len(disabled)}" if disabled else ""))
 
 
     issues = bool(fails or disabled or judge.errors or send_errors)
-    if not DRY_RUN and (SCAN_SUMMARY == "always" or (SCAN_SUMMARY == "issues" and issues)):
+    if not DRY_RUN and (summary_setting == "always" or (summary_setting == "issues" and issues)):
         errs = broadcast(rt.client, _summary_text(summary), config.TELEGRAM_ADMIN_CHAT_IDS, silent=True)
         for e in errs:
             log(f"요약 발송 실패: {e}")
     return 0
+
 
 
 
@@ -625,6 +611,7 @@ def run_check(rt: Runtime) -> int:
 
 
 
+
 # ─────────────────────────────────────────────────────────────────────
 # 5. 진입점
 # ─────────────────────────────────────────────────────────────────────
@@ -659,6 +646,7 @@ def main(argv: list[str]) -> int:
     finally:
         if rt is not None:
             rt.close()
+
 
 
 if __name__ == "__main__":
