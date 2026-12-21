@@ -67,8 +67,10 @@ BOT_COMMANDS: list[tuple[str, str]] = [
     ("disable", "사이트 비활성화  /disable <id 또는 이름>"),
     ("stats",   "알림 · 피드백 통계"),
     ("status",  "최근 스캔 상태"),
+    ("summary", "스캔 요약 확인/자동 설정 · /summary [on|off|issues]"),
     ("recent",  "최근 판정 기록  /recent [N] [사이트|상태]"),
 ]
+
 
 
 
@@ -222,6 +224,7 @@ class TelegramClient:
 
 
 
+
 # ─────────────────────────────────────────────────────────────────────
 # 2. 화이트리스트 · 텍스트 헬퍼
 # ─────────────────────────────────────────────────────────────────────
@@ -305,6 +308,7 @@ def split_text(text: str, limit: int) -> list[str]:
 
 
 
+
 # ─────────────────────────────────────────────────────────────────────
 # 3. 알림 메시지 · 버튼
 # ─────────────────────────────────────────────────────────────────────
@@ -335,7 +339,7 @@ def tally(alert: Optional[dict]) -> tuple[int, int]:
 
 
 
-def format_alert(post: dict, *, review: bool = False) -> str:
+def format_alert(post: dict) -> str:
     title = esc((post.get("title") or "(제목 없음)")[:300])
     site = esc((post.get("site_name") or post.get("site_id") or "알 수 없는 사이트")[:60])
     url = str(post.get("url") or "")
@@ -350,7 +354,7 @@ def format_alert(post: dict, *, review: bool = False) -> str:
     basis = "제목+본문 검증" if post.get("body_checked") else "제목만 검증 (본문 열람 실패)"
 
 
-    header = f"🤔 <b>애매한 공모 · 확인해주세요</b> · {site}" if review else f"📢 <b>새 공모</b> · {site}"
+    header = f"📢 <b>새 공모</b> · {site}"
     lines = [header, f"<b>{title}</b>", ""]
     lines.append(f"🗓 게시일: {esc(posted) if posted else '미확인'}")
     if deadline:
@@ -364,31 +368,23 @@ def format_alert(post: dict, *, review: bool = False) -> str:
     else:
         lines.append("⏰ 마감: 본문에서 확인 필요 (자동 추출 실패)")
     lines.append("")
-    if review:
-        lines.append(f"🤖 AI가 확신하지 못했습니다 (신뢰도 {conf_txt}) — {esc(reason)}")
-        lines.append(basis)
-    else:
-        lines.append(f"🤖 {esc(reason)}")
-        lines.append(f"신뢰도 {conf_txt} · {basis}")
+    lines.append(f"🤖 {esc(reason)}")
+    lines.append(f"신뢰도 {conf_txt} · {basis}")
     if url:
         lines.append(f'🔗 <a href="{esc_attr(url)}">공고 바로가기</a>')
     lines.append("")
-    if review:
-        lines.append("<i>공모가 맞으면 👍, 아니면 👎 — 다음 판정 정확도에 반영됩니다.</i>")
-    else:
-        lines.append("<i>맞는 알림이면 👍, 잘못 온 알림이면 👎 — 다음 판정에 반영됩니다.</i>")
+    lines.append("<i>맞는 알림이면 👍, 잘못 온 알림이면 👎 — 다음 판정에 반영됩니다.</i>")
     return "\n".join(lines)
 
 
 
 
 def send_alert(client: TelegramClient, post: dict, feedback: FeedbackStore,
-               chat_ids: Optional[Iterable[int]] = None, *, review: bool = False) -> dict:
+               chat_ids: Optional[Iterable[int]] = None) -> dict:
     """알림 대상 전체에 발송하고 FeedbackStore 에 등록. 저장(feedback.save())은 호출자가 한다.
-    review=True 면 확신 부족(low_conf) 판정을 '애매합니다, 확인해주세요' 문구로 발송한다.
     반환 {"sent": [(chat_id, message_id), ...], "errors": [str, ...]}"""
     targets = list(chat_ids) if chat_ids is not None else list(config.TELEGRAM_ALERT_CHAT_IDS)
-    text = format_alert(post, review=review)
+    text = format_alert(post)
     result: dict[str, list] = {"sent": [], "errors": []}
     for cid in targets:
         try:
@@ -415,6 +411,7 @@ def broadcast(client: TelegramClient, text: str, chat_ids: Optional[Iterable[int
         except TelegramError as e:
             errors.append(f"chat {cid}: {e}")
     return errors
+
 
 
 
@@ -448,6 +445,7 @@ def _answer_quietly(client: TelegramClient, cq_id: Optional[str], text: str = ""
 
 
 
+
 def _recover_callback_alert(chat_id: int | str, message_id: int, msg: dict) -> dict:
     text = str(msg.get("text") or "")
     url = ""
@@ -465,6 +463,8 @@ def _recover_callback_alert(chat_id: int | str, message_id: int, msg: dict) -> d
     lines = [x.strip() for x in text.splitlines() if x.strip()]
     title = next((x for x in lines if not x.startswith(("📢", "🤔", "🗓", "⏰", "🤖", "신뢰도", "🔗", "맞는", "공모가"))), "(복구된 알림)")[:300]
     return {"key": post_key(url, title=title), "site_id": "", "site_name": "", "title": title, "url": url, "deadline": "", "ai_reason": "", "ai_confidence": None}
+
+
 
 
 def handle_vote(client: TelegramClient, feedback: FeedbackStore, callback_query: dict) -> str:
@@ -503,6 +503,7 @@ def handle_vote(client: TelegramClient, feedback: FeedbackStore, callback_query:
             if "not modified" not in e.description.lower():
                 print(f"[telegram] 버튼 갱신 실패 chat={chat_id} msg={message_id}: {e}")
     return status
+
 
 
 
@@ -548,6 +549,7 @@ def _print_updates(client: TelegramClient) -> None:
     if ids:
         print("\nTELEGRAM_ALLOWED_CHAT_IDS=" + ",".join(str(i) for i in sorted(ids)))
         print("(개인 채팅은 양수, 단톡방은 음수 id. 필요한 것만 골라 넣으세요)")
+
 
 
 
