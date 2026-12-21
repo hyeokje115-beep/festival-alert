@@ -15,6 +15,7 @@ commands.py — 텔레그램 명령 처리                                      
   /list                   사이트 목록 (상태 · 실패 횟수)
   /remove /disable /enable <id 또는 이름>   (관리자 chat_id 만)
   /status                 최근 스캔 결과 · 실패 사이트
+  /summary                최신 스캔 요약 확인 · on|off|issues 로 자동 발송 설정
   /stats                  알림 · 👍👎 통계 · 기록 분포
   /kr [off] <id 또는 이름>  한국 PC 러너 담당 사이트 지정/해제 · /kr 만 보내면 목록   (관리자)
   /recent [N] [사이트|상태]  최근 판정 기록 N건 (제목 · 판정 · 근거 · 링크. 첫스캔/이관 기록 제외)
@@ -42,7 +43,8 @@ from storage import (STATUS_AI_NO, STATUS_ALERTED, STATUS_EXPIRED, STATUS_LOW_CO
 from telegram_client import TelegramClient, TelegramError, esc, is_admin, is_allowed, user_display_name
 
 
-_CMD_RE = re.compile(r"^/([A-Za-z_]\w*)(?:@\w+)?(?:\s+([\s\S]*))?$")
+_CMD_RE = re.compile(r"^/([A-Za-z_]\w*)(?:@\w+)?(?:\s+([\s\S]*))?$"
+)
 _URL_RE = re.compile(r"(?:https?://)?(?:[\w-]+\.)+[A-Za-z]{2,}(?:[:/?#]\S*)?")
 
 
@@ -64,6 +66,7 @@ HELP_TEXT = (
     "/list — 감시 사이트 목록\n"
     "/remove · /disable · /enable &lt;id 또는 이름&gt;\n"
     "/status — 최근 스캔 결과\n"
+    "/summary — 스캔 요약 확인/자동 설정 (on|off|issues)\n"
     "/stats — 알림 · 👍👎 통계\n"
     "/recent [N] [사이트|상태] — 최근 판정 기록 (AI 근거 포함)\n"
     "/kr [off] &lt;id&gt; — 한국 PC 에서만 접속되는 사이트 지정/해제 (자동 이관됨)\n"
@@ -80,6 +83,7 @@ def parse_command(text: str) -> tuple[str, str]:
     if not m:
         return "", (text or "").strip()
     return m.group(1).lower(), (m.group(2) or "").strip()
+
 
 
 
@@ -432,9 +436,35 @@ class CommandHandler:
         if off:
             lines.append(f"비활성 {len(off)}개: " + ", ".join(esc(s['name']) for s in off[:8]))
         lines.append("")
+        summary_setting = str(self.state.get("scan_summary") or "never").strip().lower()
+        summary_text = {"always": "항상", "issues": "문제 시", "never": "꺼짐"}.get(summary_setting, "꺼짐")
+        lines.append(f"스캔 요약 자동: {summary_text} (변경: /summary on|off|issues)")
         lines.append(f"명령 처리: {esc(str(self.state.get('last_inbox_at') or '기록 없음')[:16])}")
         lines.append("스캔 예약: 매일 09:00 · 18:00 (KST, 수 분~수십 분 지연 가능)")
         self._reply(chat_id, "\n".join(lines), silent=True)
+
+    def _cmd_summary(self, chat_id, user, args, chat):
+        """스캔 요약: /summary (최신) · /summary on|off|issues"""
+        action = (args or "").strip().lower()
+        if action in ("on", "always"):
+            self.state.set(scan_summary="always")
+            self._reply(chat_id, "🔔 스캔 요약을 항상 보내도록 설정했습니다.\n자동 발송을 끄려면 /summary off", silent=True)
+            return "summary_on"
+        if action in ("off", "never"):
+            self.state.set(scan_summary="never")
+            self._reply(chat_id, "🔕 스캔 요약을 껐습니다.\n필요할 때 /summary 로 최신 요약을 확인할 수 있습니다.", silent=True)
+            return "summary_off"
+        if action in ("issues", "problem"):
+            self.state.set(scan_summary="issues")
+            self._reply(chat_id, "🔔 문제가 있을 때만 스캔 요약을 보내도록 설정했습니다.\n항상 보내려면 /summary on", silent=True)
+            return "summary_issues"
+        last = self.state.get("last_scan") or {}
+        if not last:
+            self._reply(chat_id, "아직 스캔 기록이 없습니다. 첫 스캔 후에 /summary 로 확인할 수 있어요.", silent=True)
+            return "summary_none"
+        from main import _summary_text
+        self._reply(chat_id, _summary_text(last), silent=True)
+        return "summary"
 
 
     def _cmd_stats(self, chat_id, user, args, chat):
