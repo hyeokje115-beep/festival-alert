@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21 17:48:05",
+  "updated_at": "2026-12-21 21:18:41",
   "alerts": {
     "-5198533799:890": {
       "key": "u:0365a7c833657a4edf28",
@@ -2844,6 +2844,42 @@
       "ai_reason": "제주문화예술재단 통합공모로 예술창작 및 공연 지원 등 예술가와 단체를 대상으로 하는 공모 사업임이 명확함.",
       "ai_confidence": 0.95,
       "sent_at": "2026-12-21 00:12:44",
+      "votes": {}
+    },
+    "-5198533799:1275": {
+      "key": "u:717ac144d54972931cc4",
+      "site_id": "momo365_net_128bd4",
+      "site_name": "지원정보 조회 문화사업지원플랫폼 모모365",
+      "title": "[한국문화예술교육진흥원] 2027 학교예술강사 지원사업 및 기획사업 운영기관 공모",
+      "url": "https://www.momo365.net/Support?cd=support&ViewType=detail&seq=181389",
+      "deadline": "2026-12-29",
+      "ai_reason": "한국문화예술교육진흥원의 학교예술강사 지원사업 운영기관 공모로, 예술교육 프로그램을 운영할 기관을 모집함이 명확함.",
+      "ai_confidence": 0.95,
+      "sent_at": "2026-12-21 21:18:38",
+      "votes": {}
+    },
+    "-5198533799:1276": {
+      "key": "u:2363cf3b82f27e857f3f",
+      "site_id": "momo365_net_128bd4",
+      "site_name": "지원정보 조회 문화사업지원플랫폼 모모365",
+      "title": "2027년 참꽃갤러리 전시지원사업 참여 예술인 모집",
+      "url": "https://www.momo365.net/Support?cd=support&ViewType=detail&seq=181388",
+      "deadline": "2026-12-30",
+      "ai_reason": "참꽃갤러리 전시지원사업 참여 예술인 모집 공고로, 접수 기간이 명시되어 있어 신청 대상이 명확함.",
+      "ai_confidence": 0.95,
+      "sent_at": "2026-12-21 21:18:39",
+      "votes": {}
+    },
+    "-5198533799:1277": {
+      "key": "u:407b97b3a80758fa6519",
+      "site_id": "momo365_net_128bd4",
+      "site_name": "지원정보 조회 문화사업지원플랫폼 모모365",
+      "title": "2027년 충북문화재단 문화예술지원사업 공모",
+      "url": "https://www.momo365.net/Support?cd=support&ViewType=detail&seq=181391",
+      "deadline": "2027-01-13",
+      "ai_reason": "충북문화재단 문화예술지원사업 공모로 예술인 및 단체를 대상으로 하며 2027-01-13까지 접수함이 명확함.",
+      "ai_confidence": 0.95,
+      "sent_at": "2026-12-21 21:18:41",
       "votes": {}
     }
   },
