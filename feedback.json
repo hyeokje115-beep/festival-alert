@@ -1,31 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22 23:56:06",
+  "updated_at": "2026-12-23 01:37:22",
   "alerts": {
-    "-5198533799:899": {
-      "key": "u:99d8ff037a889e110506",
-      "site_id": "momo365_net_128bd4",
-      "site_name": "지원정보 조회 문화사업지원플랫폼 모모365",
-      "title": "2027년 문학상주작가 지원사업 공모",
-      "url": "https://www.momo365.net/Support?cd=support&ViewType=detail&seq=178750",
-      "deadline": "2026-11-13",
-      "ai_reason": "2027년 문학상주작가 지원사업 공모로, 작가를 대상으로 하는 지원사업이며 접수 기간이 명시되어 있음.",
-      "ai_confidence": 0.95,
-      "sent_at": "2026-11-08 00:24:30",
-      "votes": {}
-    },
-    "-5198533799:900": {
-      "key": "u:dcd96c78bbc6eb866c70",
-      "site_id": "momo365_net_128bd4",
-      "site_name": "지원정보 조회 문화사업지원플랫폼 모모365",
-      "title": "2027 공연장상주단체 육성지원사업 참여 공연장 모집 공고",
-      "url": "https://www.momo365.net/Support?cd=support&ViewType=detail&seq=179255",
-      "deadline": "2026-11-13",
-      "ai_reason": "공연장상주단체 육성지원사업 참여 공연장 모집 공고로, 신청 주체와 접수 기간이 명확함.",
-      "ai_confidence": 0.95,
-      "sent_at": "2026-11-08 00:24:31",
-      "votes": {}
-    },
     "-5198533799:906": {
       "key": "u:9adba5711c92bf24c131",
       "site_id": "culture_go_kr_42d609",
@@ -2952,6 +2928,30 @@
       "ai_reason": "축제 지역문화예술공연 참여 단체 모집공고로, 2026.12.22부터 12.31까지 접수 기간이 명시되어 있음.",
       "ai_confidence": 0.95,
       "sent_at": "2026-12-22 21:04:53",
+      "votes": {}
+    },
+    "-5198533799:1291": {
+      "key": "u:cbf9903dc7327aefd0f7",
+      "site_id": "thearts_arko_or_kr_e4c473",
+      "site_name": "아르코 통합플랫폼 공모",
+      "title": "아트누리 경남문화예술진흥원 전체 2027년 지역문화예술육성지원사업 공고 2026.12.21 - 2027.01.15 경남 전체",
+      "url": "https://artnuri.or.kr/crawler/info/view.do?seNo=001&key=2301170002&docid=S66715",
+      "deadline": "2027-01-15",
+      "ai_reason": "2027년 지역문화예술육성지원사업 공고로 예술가 및 단체를 대상으로 하는 창작지원 공모임이 명확함.",
+      "ai_confidence": 0.95,
+      "sent_at": "2026-12-23 01:37:21",
+      "votes": {}
+    },
+    "-5198533799:1292": {
+      "key": "u:d3a154a67bc80a0438a0",
+      "site_id": "thearts_arko_or_kr_077764",
+      "site_name": "아르코 통합플랫폼 공모",
+      "title": "아트누리 수원문화재단 전통 2027년 수원전통문화관 기획전시실 정기대관 공고 2026.12.21 - 2027.01.20 경기 전체",
+      "url": "https://artnuri.or.kr/crawler/info/view.do?seNo=001&key=2301170002&docid=S66712",
+      "deadline": "2027-01-20",
+      "ai_reason": "수원전통문화관 기획전시실 정기대관 공고로 예술가 및 단체의 전시 공간 신청을 받고 있음이 명확함.",
+      "ai_confidence": 0.95,
+      "sent_at": "2026-12-23 01:37:22",
       "votes": {}
     }
   },
