@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22 09:44:55",
+  "updated_at": "2026-12-22 14:10:49",
   "alerts": {
     "-5198533799:899": {
       "key": "u:99d8ff037a889e110506",
@@ -2820,6 +2820,126 @@
       "ai_reason": "레지던시 입주예술인 모집 공고로 예술인을 대상으로 하는 창작 지원 공모 성격이 명확함.",
       "ai_confidence": 0.75,
       "sent_at": "2026-12-22 03:37:11",
+      "votes": {}
+    },
+    "-5198533799:1280": {
+      "key": "u:edc0f3609bc6ebaef55a",
+      "site_id": "momo365_net_128bd4",
+      "site_name": "지원정보 조회 문화사업지원플랫폼 모모365",
+      "title": "2027년 경기창작캠퍼스 정규 레지던시 입주예술인 모집 공고",
+      "url": "https://www.momo365.net/Support?cd=support&ViewType=detail&seq=181478",
+      "deadline": "2026-12-31",
+      "ai_reason": "경기창작캠퍼스 입주예술인 모집 공고로 신청 주체와 접수 기간이 명확함.",
+      "ai_confidence": 0.95,
+      "sent_at": "2026-12-22 14:10:39",
+      "votes": {}
+    },
+    "-5198533799:1281": {
+      "key": "u:8c743ca722cc46978401",
+      "site_id": "momo365_net_128bd4",
+      "site_name": "지원정보 조회 문화사업지원플랫폼 모모365",
+      "title": "2027년 지동예술샘터 레지던시 프로그램 참여작가 공모",
+      "url": "https://www.momo365.net/Support?cd=support&ViewType=detail&seq=181426",
+      "deadline": "2027-01-04",
+      "ai_reason": "지동예술샘터 레지던시 참여작가 공모로, 예술가 대상의 모집 공고가 명확함.",
+      "ai_confidence": 0.95,
+      "sent_at": "2026-12-22 14:10:40",
+      "votes": {}
+    },
+    "-5198533799:1282": {
+      "key": "u:5dca4ab4eed76596160a",
+      "site_id": "momo365_net_128bd4",
+      "site_name": "지원정보 조회 문화사업지원플랫폼 모모365",
+      "title": "2027년 수원아트스튜디오 푸른지대창작샘터 7기 레지던시 참여작가 공모",
+      "url": "https://www.momo365.net/Support?cd=support&ViewType=detail&seq=181425",
+      "deadline": "2027-01-04",
+      "ai_reason": "수원아트스튜디오 레지던시 참여작가 공모로, 예술가 대상의 모집 공고가 명확함.",
+      "ai_confidence": 0.95,
+      "sent_at": "2026-12-22 14:10:41",
+      "votes": {}
+    },
+    "-5198533799:1283": {
+      "key": "u:5f6253d0334bca4d3c06",
+      "site_id": "momo365_net_128bd4",
+      "site_name": "지원정보 조회 문화사업지원플랫폼 모모365",
+      "title": "2027년 제주문화예술재단 통합공모 1차 안내",
+      "url": "https://www.momo365.net/Support?cd=support&ViewType=detail&seq=181413",
+      "deadline": "2027-01-11",
+      "ai_reason": "제주문화예술재단 통합공모 1차 안내로 예술가 및 단체 대상 지원사업 모집이 명확함",
+      "ai_confidence": 0.95,
+      "sent_at": "2026-12-22 14:10:42",
+      "votes": {}
+    },
+    "-5198533799:1284": {
+      "key": "u:2657b6d482a71876e238",
+      "site_id": "kcdf_or_kr_6bd01c",
+      "site_name": "한국공예·디자인문화진흥원 사업공모",
+      "title": "2027 공예청년 인턴십 지원사업 참여기관 모집공고",
+      "url": "https://www.kcdf.or.kr/brd/board/337/L/menu/284?brdType=R&thisPage=1&bbIdx=9286&brdCodeValue=",
+      "deadline": "2027-01-22",
+      "ai_reason": "공예 분야 인턴십 지원사업 참여기관 모집 공고로 신청 주체와 접수 기간이 명확함.",
+      "ai_confidence": 0.95,
+      "sent_at": "2026-12-22 14:10:43",
+      "votes": {}
+    },
+    "-5198533799:1285": {
+      "key": "u:ac6d02e579b45260e6a3",
+      "site_id": "momo365_net_128bd4",
+      "site_name": "지원정보 조회 문화사업지원플랫폼 모모365",
+      "title": "2027년도 전문예술단체 정기예술활동지원 공모",
+      "url": "https://www.momo365.net/Support?cd=support&ViewType=detail&seq=181476",
+      "deadline": "2027-01-25",
+      "ai_reason": "전문예술단체 대상 정기예술활동지원 공모로, 접수 기간이 명확히 공시되어 있음.",
+      "ai_confidence": 0.95,
+      "sent_at": "2026-12-22 14:10:45",
+      "votes": {}
+    },
+    "-5198533799:1286": {
+      "key": "u:34aec5e79b5de1ae9800",
+      "site_id": "momo365_net_128bd4",
+      "site_name": "지원정보 조회 문화사업지원플랫폼 모모365",
+      "title": "2027년도 전문예술지원사업 모집 공고",
+      "url": "https://www.momo365.net/Support?cd=support&ViewType=detail&seq=181475",
+      "deadline": "2027-01-25",
+      "ai_reason": "강원문화재단 전문예술지원사업 모집 공고로 예술인 및 단체를 대상으로 하며 접수 기간이 명시됨.",
+      "ai_confidence": 0.95,
+      "sent_at": "2026-12-22 14:10:46",
+      "votes": {}
+    },
+    "-5198533799:1287": {
+      "key": "u:06afa3eb94630b1a402b",
+      "site_id": "ncas_or_kr_4207b8",
+      "site_name": "국립아시아문화전당_공모",
+      "title": "2027년도 전문예술지원사업 모집 공고(1/11~1/25) 상세보기",
+      "url": "https://www.gwcf.or.kr/ko/culture-business/business.html?bbsId=BBSMSTR_000000000002&nttId=56915&pageIndex=1&action=read",
+      "deadline": "2027-01-25",
+      "ai_reason": "전문예술인 및 단체를 대상으로 하는 2027년도 전문예술지원사업 모집 공고로 접수 기간이 명시되어 있음.",
+      "ai_confidence": 0.95,
+      "sent_at": "2026-12-22 14:10:47",
+      "votes": {}
+    },
+    "-5198533799:1288": {
+      "key": "u:41b45b71eb8af08ad1c0",
+      "site_id": "momo365_net_128bd4",
+      "site_name": "지원정보 조회 문화사업지원플랫폼 모모365",
+      "title": "2027년 원로예술인지원(원로예술공연지원) 공고",
+      "url": "https://www.momo365.net/Support?cd=support&ViewType=detail&seq=181474",
+      "deadline": "2027-01-25",
+      "ai_reason": "원로예술인 대상 공연 지원사업 공고로 신청 주체와 접수 기간이 명확함.",
+      "ai_confidence": 0.95,
+      "sent_at": "2026-12-22 14:10:48",
+      "votes": {}
+    },
+    "-5198533799:1289": {
+      "key": "u:5a919f92e8bb1c59ed71",
+      "site_id": "ncas_or_kr_4207b8",
+      "site_name": "국립아시아문화전당_공모",
+      "title": "2027년 원로예술인지원(원로예술공연지원) 공고(1/11~1/25) 상세보기",
+      "url": "https://gwcf.or.kr/ko/culture-business/business.html?bbsId=BBSMSTR_000000000002&nttId=56916&pageIndex=1&action=read",
+      "deadline": "2027-01-25",
+      "ai_reason": "원로예술인 대상 공연 지원사업 공고로, 신청 주체와 접수 기간이 명확함.",
+      "ai_confidence": 0.95,
+      "sent_at": "2026-12-22 14:10:49",
       "votes": {}
     }
   },
