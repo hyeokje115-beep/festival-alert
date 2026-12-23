@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23 15:36:44",
+  "updated_at": "2026-12-23 20:58:14",
   "alerts": {
     "-5198533799:906": {
       "key": "u:9adba5711c92bf24c131",
@@ -2988,6 +2988,18 @@
       "ai_reason": "전시장 수시 대관 공고로 예술인 및 단체를 대상으로 하는 전시 공간 지원 모집임이 명확함.",
       "ai_confidence": 0.7,
       "sent_at": "2026-12-23 13:35:25",
+      "votes": {}
+    },
+    "-5198533799:1296": {
+      "key": "u:5fe648fc3efad49f5ba1",
+      "site_id": "culture_go_kr_42d609",
+      "site_name": "누려요 문화혜택 문화지원사업 캘린더(목록)",
+      "title": "<2027 국립극장 전통연희공연예술 (마당놀이) 지역 순회공연> 2차 공모 신청 안내 지원대상 기업·단체",
+      "url": "https://www.culture.go.kr/portal/cltBnf/cltSup/view.do?viewTp=3&rcrtSn=258142&indRow=28&menuNo=200104&yearmonth=&weekju=&selectType=&sWord=",
+      "deadline": "",
+      "ai_reason": "전통연희공연예술 지역 순회공연을 위한 기업·단체 대상 2차 공모 안내로 신청 주체와 목적이 명확함.",
+      "ai_confidence": 0.75,
+      "sent_at": "2026-12-23 20:58:14",
       "votes": {}
     }
   },
