@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24 22:17:49",
+  "updated_at": "2026-12-25 01:10:24",
   "alerts": {
     "-5198533799:911": {
       "key": "u:ed293e53a8f63cbe0a47",
@@ -3036,6 +3036,54 @@
       "ai_reason": "중학교 오케스트라 운영을 위한 음악감독 및 지도강사 모집 공고로 신청 주체와 분야가 명확함.",
       "ai_confidence": 0.95,
       "sent_at": "2026-12-24 20:55:29",
+      "votes": {}
+    },
+    "-5198533799:1301": {
+      "key": "u:bda3d0ada1ad6c5d93b5",
+      "site_id": "thearts_arko_or_kr_e4c473",
+      "site_name": "",
+      "title": "아트누리 경남문화예술진흥원 전체 2026년 동남아트센터 상반기 수시 대관(전시홀) 모집 2025.12.17 - 2026.12.30 경남 전체",
+      "url": "https://artnuri.or.kr/crawler/info/view.do?seNo=001&key=2301170002&docid=S58423",
+      "deadline": "2026-12-30",
+      "ai_reason": "",
+      "ai_confidence": null,
+      "sent_at": "2026-12-25 01:10:21",
+      "votes": {}
+    },
+    "-5198533799:1302": {
+      "key": "u:d601dbeb62ff8a543f44",
+      "site_id": "momo365_net_128bd4",
+      "site_name": "지원정보 조회 문화사업지원플랫폼 모모365",
+      "title": "2027년 국가유산 미디어아트 사업(추가선정) 공모계획 알림",
+      "url": "https://www.momo365.net/Support?cd=support&ViewType=detail&seq=180991",
+      "deadline": "2026-12-30",
+      "ai_reason": "국가유산 미디어아트 사업 추가선정 공모로, 사업자 및 단체를 대상으로 하는 지원사업이 명확함.",
+      "ai_confidence": 0.95,
+      "sent_at": "2026-12-25 01:10:22",
+      "votes": {}
+    },
+    "-5198533799:1303": {
+      "key": "u:2363cf3b82f27e857f3f",
+      "site_id": "momo365_net_128bd4",
+      "site_name": "지원정보 조회 문화사업지원플랫폼 모모365",
+      "title": "2027년 참꽃갤러리 전시지원사업 참여 예술인 모집",
+      "url": "https://www.momo365.net/Support?cd=support&ViewType=detail&seq=181388",
+      "deadline": "2026-12-30",
+      "ai_reason": "참꽃갤러리 전시지원사업 참여 예술인 모집 공고로, 접수 기간이 명시되어 있어 신청 대상이 명확함.",
+      "ai_confidence": 0.95,
+      "sent_at": "2026-12-25 01:10:23",
+      "votes": {}
+    },
+    "-5198533799:1304": {
+      "key": "u:52d0da9d619b8439a95b",
+      "site_id": "culture_go_kr_14f8cf",
+      "site_name": "누려요 문화혜택 문화지원사업 캘린더(목록)",
+      "title": "2026 찾아가는 문화공연 전문예술인 및 단체 DB모집 공고 지원대상 예술인,기업·단체",
+      "url": "https://www.culture.go.kr/portal/cltBnf/cltSup/view.do?viewTp=3&rcrtSn=212890&indRow=46&menuNo=200104&yearmonth=20260918&weekju=3&selectType=&sWord=",
+      "deadline": "",
+      "ai_reason": "전문예술인 및 단체를 대상으로 하는 공연 분야 DB 모집 공고로 신청 주체와 분야가 명확함.",
+      "ai_confidence": 0.7,
+      "sent_at": "2026-12-25 01:10:24",
       "votes": {}
     }
   },
