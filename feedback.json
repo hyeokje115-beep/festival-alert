@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24 14:57:13",
+  "updated_at": "2026-12-24 20:55:29",
   "alerts": {
     "-5198533799:911": {
       "key": "u:ed293e53a8f63cbe0a47",
@@ -3024,6 +3024,18 @@
       "ai_reason": "공연예술 연습을 위한 수시대관 공모로 신청 대상과 기간이 명확함.",
       "ai_confidence": 0.9,
       "sent_at": "2026-12-24 13:35:31",
+      "votes": {}
+    },
+    "-5198533799:1300": {
+      "key": "u:192dcafcc00f42b3c016",
+      "site_id": "tyhansancf_or_kr_22a015",
+      "site_name": "tyhansancf.or.kr 알림마당",
+      "title": "[공고 제 2026-125호]2027 중학교오케스트라 운영지원사업 음악감독[지휘자]및 지도강사 모집 공고",
+      "url": "https://tyhansancf.or.kr/notice/view.html?Ncode=b3&num=1353&keyfield=&keyword=",
+      "deadline": "",
+      "ai_reason": "중학교 오케스트라 운영을 위한 음악감독 및 지도강사 모집 공고로 신청 주체와 분야가 명확함.",
+      "ai_confidence": 0.95,
+      "sent_at": "2026-12-24 20:55:29",
       "votes": {}
     }
   },
