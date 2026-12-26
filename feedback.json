@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26 11:15:18",
+  "updated_at": "2026-12-26 13:10:35",
   "alerts": {
-    "-5198533799:918": {
-      "key": "u:c8d72aa8d3ca48a648a2",
-      "site_id": "ncas_or_kr_4207b8",
-      "site_name": "국립아시아문화전당_공모",
-      "title": "경기문화재단 경기젊은작가(New Blood) 2026년 작품구입 공모 공고(11/2~11/16) 상세보기",
-      "url": "https://www.ggcf.kr/boards/businessNotices/articles/21654",
-      "deadline": "2026-11-16",
-      "ai_reason": "경기문화재단에서 시각예술 작가를 대상으로 작품 구입 공모를 진행하며 접수 기간이 명시되어 있음.",
-      "ai_confidence": 0.95,
-      "sent_at": "2026-11-11 01:59:34",
-      "votes": {}
-    },
     "-5198533799:920": {
       "key": "u:dc63721d2c5b0a5cbea2",
       "site_id": "ncas_or_kr_4207b8",
@@ -3108,6 +3096,18 @@
       "ai_reason": "축제 지역문화예술공연 참여 단체 모집공고로, 2026.12.22부터 12.31까지 접수 기간이 명시되어 있음.",
       "ai_confidence": 0.95,
       "sent_at": "2026-12-26 01:26:35",
+      "votes": {}
+    },
+    "-5198533799:1313": {
+      "key": "u:e2195d4632d737c42ac8",
+      "site_id": "culture_go_kr_14f8cf",
+      "site_name": "누려요 문화혜택 문화지원사업 캘린더(목록)",
+      "title": "밀양문화관광재단 <찾아가는 전시 2026> 수요처 수시모집 공고 지원대상 기업·단체",
+      "url": "https://www.culture.go.kr/portal/cltBnf/cltSup/view.do?viewTp=3&rcrtSn=206867&indRow=63&menuNo=200104&yearmonth=20260918&weekju=3&selectType=&sWord=",
+      "deadline": "",
+      "ai_reason": "전시 수요처를 모집하는 공고로, 수시모집 문구가 명시되어 있음.",
+      "ai_confidence": 0.7,
+      "sent_at": "2026-12-26 13:10:35",
       "votes": {}
     }
   },
