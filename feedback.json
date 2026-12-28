@@ -1,31 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28 15:05:37",
+  "updated_at": "2026-12-28 22:40:49",
   "alerts": {
-    "-5198533799:937": {
-      "key": "u:8c8f46d8efb83e6760c8",
-      "site_id": "acc_go_kr_993369",
-      "site_name": "국립아시아문화전당_공지",
-      "title": "2027 국립아시아문화전당재단 미디어아트 협력 전시 기관 모집 공고",
-      "url": "https://www.acc.go.kr/main/board/board.do?PID=0701&boardID=NOTICE&action=Read&idx=2932&searchType=all&searchText=&pageIndex=1",
-      "deadline": "2026-12-04",
-      "ai_reason": "미디어아트 협력 전시 기관 모집 공고로, 신청 주체와 접수 기간이 명확함.",
-      "ai_confidence": 0.95,
-      "sent_at": "2026-11-13 13:37:26",
-      "votes": {}
-    },
-    "-5198533799:938": {
-      "key": "u:e8d6b824cd8f709505e7",
-      "site_id": "momo365_net_128bd4",
-      "site_name": "지원정보 조회 문화사업지원플랫폼 모모365",
-      "title": "[공연]2027년 용인문화재단 공연장 상주단체 지원사업 수행단체 모집",
-      "url": "https://www.momo365.net/Support?cd=support&ViewType=detail&seq=179586",
-      "deadline": "2026-12-04",
-      "ai_reason": "공연장 상주단체 지원사업 수행단체 모집 공고로, 공연예술단체를 대상으로 하는 지원사업이 명확함.",
-      "ai_confidence": 0.95,
-      "sent_at": "2026-11-13 21:38:15",
-      "votes": {}
-    },
     "-5198533799:940": {
       "key": "u:5ce079e8be39ac66c6ae",
       "site_id": "culture_go_kr_42d609",
