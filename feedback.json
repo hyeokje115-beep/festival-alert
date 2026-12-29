@@ -1,31 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30 00:58:12",
+  "updated_at": "2026-12-30 02:04:17",
   "alerts": {
-    "-5198533799:950": {
-      "key": "u:6bc0b8e85fbf41b2f94d",
-      "site_id": "kcdf_or_kr_6bd01c",
-      "site_name": "한국공예·디자인문화진흥원 사업공모",
-      "title": "2027 KCDF 공예·디자인 공모전시 모집 공고",
-      "url": "https://www.kcdf.or.kr/brd/board/337/L/menu/284?brdType=R&thisPage=1&bbIdx=9218&brdCodeValue=",
-      "deadline": "2026-11-20",
-      "ai_reason": "공예·디자인 분야 작가 및 기획자를 대상으로 하는 전시 지원사업 공모로 접수 기간이 명시되어 있음.",
-      "ai_confidence": 0.95,
-      "sent_at": "2026-11-15 00:34:33",
-      "votes": {}
-    },
-    "-5198533799:951": {
-      "key": "u:c341dcb1c4813da72c3f",
-      "site_id": "momo365_net_128bd4",
-      "site_name": "지원정보 조회 문화사업지원플랫폼 모모365",
-      "title": "수원SK아트리움 2027년도 아트갤러리 전시 모집 공고",
-      "url": "https://www.momo365.net/Support?cd=support&ViewType=detail&seq=179157",
-      "deadline": "2026-11-20",
-      "ai_reason": "수원SK아트리움 2027년도 아트갤러리 전시 모집 공고로 예술가 대상 참여 모집이 명확함.",
-      "ai_confidence": 0.95,
-      "sent_at": "2026-11-15 00:34:34",
-      "votes": {}
-    },
     "-5198533799:956": {
       "key": "u:9e527804f067341338a0",
       "site_id": "thearts_arko_or_kr_e4c473",
@@ -2928,6 +2904,66 @@
       "ai_reason": "대구아트웨이 입주예술인(단체) 모집 공고로, 신청 주체와 접수 기간이 명확함.",
       "ai_confidence": 0.95,
       "sent_at": "2026-12-29 22:03:05",
+      "votes": {}
+    },
+    "-5198533799:1324": {
+      "key": "u:f7f3e0606f4029385d8d",
+      "site_id": "momo365_net_128bd4",
+      "site_name": "지원정보 조회 문화사업지원플랫폼 모모365",
+      "title": "2027년도 대구문화예술지원사업 공모 공고",
+      "url": "https://www.momo365.net/Support?cd=support&ViewType=detail&seq=181105",
+      "deadline": "2027-01-04",
+      "ai_reason": "대구문화예술진흥원의 2027년도 문화예술지원사업 공모로, 예술인 및 단체를 대상으로 접수 기간이 명시되어 있음.",
+      "ai_confidence": 0.95,
+      "sent_at": "2026-12-30 02:04:13",
+      "votes": {}
+    },
+    "-5198533799:1325": {
+      "key": "u:aab53a4d3591f17878ae",
+      "site_id": "ncas_or_kr_4207b8",
+      "site_name": "국립아시아문화전당_공모",
+      "title": "2027년도 대구문화예술지원사업 공모 공고(12/16~1/4) 상세보기",
+      "url": "https://dgfca.or.kr/article/NOTICE/detail/19905?article_seq=&prt_seq=&flag=&pageIndex=1&searchOrderBy=&searchCondition=TA.SUBJECT&searchKeyword=",
+      "deadline": "2027-01-04",
+      "ai_reason": "대구문화예술진흥원의 예술단체 및 예술인 대상 지원사업 공모로 접수 기간이 명시되어 있음.",
+      "ai_confidence": 0.95,
+      "sent_at": "2026-12-30 02:04:14",
+      "votes": {}
+    },
+    "-5198533799:1326": {
+      "key": "u:87406a1993519bbe8bab",
+      "site_id": "thearts_arko_or_kr_e4c473",
+      "site_name": "아르코 통합플랫폼 공모",
+      "title": "아트누리 대구문화예술진흥원 전체 2027년도 대구문화예술지원사업 공모 공고 2026.12.14 - 2027.01.04 대구 전체",
+      "url": "https://artnuri.or.kr/crawler/info/view.do?seNo=001&key=2301170002&docid=S66607",
+      "deadline": "2027-01-04",
+      "ai_reason": "2027년도 대구문화예술지원사업 공모 공고로 예술가 및 단체를 대상으로 하는 창작지원 사업임이 명확함.",
+      "ai_confidence": 0.95,
+      "sent_at": "2026-12-30 02:04:15",
+      "votes": {}
+    },
+    "-5198533799:1327": {
+      "key": "u:8c743ca722cc46978401",
+      "site_id": "momo365_net_128bd4",
+      "site_name": "지원정보 조회 문화사업지원플랫폼 모모365",
+      "title": "2027년 지동예술샘터 레지던시 프로그램 참여작가 공모",
+      "url": "https://www.momo365.net/Support?cd=support&ViewType=detail&seq=181426",
+      "deadline": "2027-01-04",
+      "ai_reason": "지동예술샘터 레지던시 참여작가 공모로, 예술가 대상의 모집 공고가 명확함.",
+      "ai_confidence": 0.95,
+      "sent_at": "2026-12-30 02:04:16",
+      "votes": {}
+    },
+    "-5198533799:1328": {
+      "key": "u:5dca4ab4eed76596160a",
+      "site_id": "momo365_net_128bd4",
+      "site_name": "지원정보 조회 문화사업지원플랫폼 모모365",
+      "title": "2027년 수원아트스튜디오 푸른지대창작샘터 7기 레지던시 참여작가 공모",
+      "url": "https://www.momo365.net/Support?cd=support&ViewType=detail&seq=181425",
+      "deadline": "2027-01-04",
+      "ai_reason": "수원아트스튜디오 레지던시 참여작가 공모로, 예술가 대상의 모집 공고가 명확함.",
+      "ai_confidence": 0.95,
+      "sent_at": "2026-12-30 02:04:17",
       "votes": {}
     }
   },
