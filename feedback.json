@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30 18:51:04",
+  "updated_at": "2026-12-30 21:14:42",
   "alerts": {
     "-5198533799:956": {
       "key": "u:9e527804f067341338a0",
@@ -2976,6 +2976,30 @@
       "ai_reason": "창작희곡 낭독쇼케이스 제작지원사업 참여 작가 모집 공고로 접수 기간이 명시되어 있음.",
       "ai_confidence": 0.95,
       "sent_at": "2026-12-30 13:34:26",
+      "votes": {}
+    },
+    "-5198533799:1330": {
+      "key": "u:511556d157138ca79820",
+      "site_id": "momo365_net_128bd4",
+      "site_name": "지원정보 조회 문화사업지원플랫폼 모모365",
+      "title": "2027년 기획전시 「S.N.A. EXHIBITION 시리즈」공모",
+      "url": "https://www.momo365.net/Support?cd=support&ViewType=detail&seq=181804",
+      "deadline": "2027-01-15",
+      "ai_reason": "영도문화예술회관 기획전시 참여 작가 공모로, 접수 기간이 명시되어 있음",
+      "ai_confidence": 0.95,
+      "sent_at": "2026-12-30 21:14:41",
+      "votes": {}
+    },
+    "-5198533799:1331": {
+      "key": "u:e4df393933158b093325",
+      "site_id": "momo365_net_128bd4",
+      "site_name": "지원정보 조회 문화사업지원플랫폼 모모365",
+      "title": "[아르헨티나] 2027 레시덴시아 코라손 해외 레지던시 참여 작가 모집",
+      "url": "https://www.momo365.net/Support?cd=support&ViewType=detail&seq=181784",
+      "deadline": "2027-03-31",
+      "ai_reason": "아르헨티나 레지던시 참여 작가 모집 공고로, 예술가 대상의 공모 성격이 명확함.",
+      "ai_confidence": 0.95,
+      "sent_at": "2026-12-30 21:14:42",
       "votes": {}
     }
   },
