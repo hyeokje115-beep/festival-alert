@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30 11:36:23",
+  "updated_at": "2026-12-30 13:34:26",
   "alerts": {
     "-5198533799:956": {
       "key": "u:9e527804f067341338a0",
@@ -2964,6 +2964,18 @@
       "ai_reason": "수원아트스튜디오 레지던시 참여작가 공모로, 예술가 대상의 모집 공고가 명확함.",
       "ai_confidence": 0.95,
       "sent_at": "2026-12-30 02:04:17",
+      "votes": {}
+    },
+    "-5198533799:1329": {
+      "key": "u:b71b2a7254b4e7f59f02",
+      "site_id": "momo365_net_128bd4",
+      "site_name": "지원정보 조회 문화사업지원플랫폼 모모365",
+      "title": "<2027 창작희곡 낭독쇼케이스 제작지원사업 - Page to Theater Project Season4> 신청 모집",
+      "url": "https://www.momo365.net/Support?cd=support&ViewType=detail&seq=181776",
+      "deadline": "2027-03-14",
+      "ai_reason": "창작희곡 낭독쇼케이스 제작지원사업 참여 작가 모집 공고로 접수 기간이 명시되어 있음.",
+      "ai_confidence": 0.95,
+      "sent_at": "2026-12-30 13:34:26",
       "votes": {}
     }
   },
