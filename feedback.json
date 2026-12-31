@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31 21:45:19",
+  "updated_at": "2027-01-01 02:11:13",
   "alerts": {
-    "-5198533799:961": {
-      "key": "u:daa951036cc257cd806a",
-      "site_id": "momo365_net_128bd4",
-      "site_name": "지원정보 조회 문화사업지원플랫폼 모모365",
-      "title": "[회원등록공고] 2027 ACC 시각예술 레지던시 공모",
-      "url": "https://www.momo365.net/Support?cd=support&ViewType=detail&seq=179628",
-      "deadline": "2026-11-26",
-      "ai_reason": "국립아시아문화전당 시각예술 레지던시 입주작가 공모로 신청 주체와 기간이 명확함.",
-      "ai_confidence": 0.95,
-      "sent_at": "2026-11-16 22:08:52",
-      "votes": {}
-    },
     "-5198533799:962": {
       "key": "u:131c7dd9173a962f44f7",
       "site_id": "culture_go_kr_42d609",
@@ -2976,6 +2964,78 @@
       "ai_reason": "예술공간 대관을 위한 수시대관 공모로, 예술인 및 단체를 대상으로 접수 기간이 명시되어 있음.",
       "ai_confidence": 0.95,
       "sent_at": "2026-12-31 21:45:19",
+      "votes": {}
+    },
+    "-5198533799:1335": {
+      "key": "u:c3c133242d2f05942b5b",
+      "site_id": "thearts_arko_or_kr_e4c473",
+      "site_name": "아르코 통합플랫폼 공모",
+      "title": "D-28 아트누리 한국문화예술위원회 전체 2027년 인바운드국제레지던시공동창제작지원 2026.12.31 - 2027.01.29 전국 단체",
+      "url": "https://artnuri.or.kr/crawler/info/view.do?seNo=001&key=2301170002&docid=CRL3636",
+      "deadline": "2027-01-29",
+      "ai_reason": "예술단체를 대상으로 하는 국제 레지던시 공동창제작 지원사업 공고로 접수 기간이 명확함.",
+      "ai_confidence": 0.95,
+      "sent_at": "2027-01-01 02:11:07",
+      "votes": {}
+    },
+    "-5198533799:1336": {
+      "key": "u:78e651b2de00d36273a6",
+      "site_id": "culture_go_kr_42d609",
+      "site_name": "누려요 문화혜택 문화지원사업 캘린더(목록)",
+      "title": "[갤러리티] 2027 상반기 전시작가 공모 OPEN CALL 지원대상 예술인",
+      "url": "https://www.culture.go.kr/portal/cltBnf/cltSup/view.do?viewTp=3&rcrtSn=258008&indRow=42&menuNo=200104&yearmonth=&weekju=&selectType=&sWord=",
+      "deadline": "",
+      "ai_reason": "제목에 전시작가 공모 및 지원대상 예술인이 명시되어 있어 공모 성격이 확인됨.",
+      "ai_confidence": 0.75,
+      "sent_at": "2027-01-01 02:11:08",
+      "votes": {}
+    },
+    "-5198533799:1337": {
+      "key": "u:2e0dcf941fc8a6f45cd0",
+      "site_id": "culture_go_kr_42d609",
+      "site_name": "누려요 문화혜택 문화지원사업 캘린더(목록)",
+      "title": "2027년 국립정동극장 지역 문화예술 활성화를 위한 기획공연 지역 투어 사업 공모 지원대상 기업·단체",
+      "url": "https://www.culture.go.kr/portal/cltBnf/cltSup/view.do?viewTp=3&rcrtSn=258093&indRow=37&menuNo=200104&yearmonth=&weekju=&selectType=&sWord=",
+      "deadline": "",
+      "ai_reason": "공연 분야 기획공연 지역 투어 사업 공모로 신청 주체가 기업 및 단체임이 명확함.",
+      "ai_confidence": 0.75,
+      "sent_at": "2027-01-01 02:11:09",
+      "votes": {}
+    },
+    "-5198533799:1338": {
+      "key": "u:8da827d43bf68786df3a",
+      "site_id": "culture_go_kr_42d609",
+      "site_name": "누려요 문화혜택 문화지원사업 캘린더(목록)",
+      "title": "2027년 공연예술 지역유통 지원사업 공모 지원대상 예술인,기업·단체",
+      "url": "https://www.culture.go.kr/portal/cltBnf/cltSup/view.do?viewTp=3&rcrtSn=255125&indRow=18&menuNo=200104&yearmonth=&weekju=&selectType=&sWord=",
+      "deadline": "",
+      "ai_reason": "공연예술 지역유통 지원사업 공모로 예술인 및 단체를 대상으로 하는 지원사업임이 명확함.",
+      "ai_confidence": 0.7,
+      "sent_at": "2027-01-01 02:11:10",
+      "votes": {}
+    },
+    "-5198533799:1339": {
+      "key": "u:1fa4190816aac02f1b14",
+      "site_id": "culture_go_kr_42d609",
+      "site_name": "누려요 문화혜택 문화지원사업 캘린더(목록)",
+      "title": "2027년 천안예술의전당 문화센터 1층 전시실 상반기 정기대관 공고 지원대상 예술인,기업·단체",
+      "url": "https://www.culture.go.kr/portal/cltBnf/cltSup/view.do?viewTp=3&rcrtSn=258375&indRow=41&menuNo=200104&yearmonth=&weekju=&selectType=&sWord=",
+      "deadline": "",
+      "ai_reason": "전시실 정기대관 공고로 예술인 및 단체를 대상으로 하는 모집 성격이 명확함.",
+      "ai_confidence": 0.75,
+      "sent_at": "2027-01-01 02:11:12",
+      "votes": {}
+    },
+    "-5198533799:1340": {
+      "key": "u:bb6941595b808e30458a",
+      "site_id": "culture_go_kr_42d609",
+      "site_name": "누려요 문화혜택 문화지원사업 캘린더(목록)",
+      "title": "2027 지역전시 유통지원 <유형1 전시콘텐츠-공간매칭 지원> 전시콘텐츠 모집 지원대상 예술인",
+      "url": "https://www.culture.go.kr/portal/cltBnf/cltSup/view.do?viewTp=3&rcrtSn=258194&indRow=20&menuNo=200104&yearmonth=&weekju=&selectType=&sWord=",
+      "deadline": "",
+      "ai_reason": "전시콘텐츠 모집 공고로 예술인을 대상으로 하는 공모 성격이 명확함.",
+      "ai_confidence": 0.75,
+      "sent_at": "2027-01-01 02:11:13",
       "votes": {}
     }
   },
