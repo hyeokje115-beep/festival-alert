@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31 19:46:13",
+  "updated_at": "2026-12-31 21:45:19",
   "alerts": {
     "-5198533799:961": {
       "key": "u:daa951036cc257cd806a",
@@ -2964,6 +2964,18 @@
       "ai_reason": "아르헨티나 레지던시 참여 작가 모집 공고로, 예술가 대상의 공모 성격이 명확함.",
       "ai_confidence": 0.95,
       "sent_at": "2026-12-30 21:14:42",
+      "votes": {}
+    },
+    "-5198533799:1334": {
+      "key": "u:b08b5d86d69d270afc58",
+      "site_id": "momo365_net_128bd4",
+      "site_name": "지원정보 조회 문화사업지원플랫폼 모모365",
+      "title": "2027년도 대구아트웨이 예술공간 상반기 수시대관 공모 안내",
+      "url": "https://www.momo365.net/Support?cd=support&ViewType=detail&seq=181846",
+      "deadline": "2027-06-21",
+      "ai_reason": "예술공간 대관을 위한 수시대관 공모로, 예술인 및 단체를 대상으로 접수 기간이 명시되어 있음.",
+      "ai_confidence": 0.95,
+      "sent_at": "2026-12-31 21:45:19",
       "votes": {}
     }
   },
