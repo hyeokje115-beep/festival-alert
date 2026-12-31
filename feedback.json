@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31 12:10:29",
+  "updated_at": "2026-12-31 13:43:10",
   "alerts": {
-    "-5198533799:960": {
-      "key": "u:8cb987a6b700f8f47319",
-      "site_id": "culture_go_kr_42d609",
-      "site_name": "누려요 문화혜택 문화지원사업 캘린더(목록)",
-      "title": "2027 국립극장 전통연희공연예술(마당놀이) 지역 순회공연> 지역 공연장 공모 신청 안내 지원대상 기업·단체",
-      "url": "https://www.culture.go.kr/portal/cltBnf/cltSup/view.do?viewTp=3&rcrtSn=256686&indRow=38&menuNo=200104&yearmonth=&weekju=&selectType=&sWord=",
-      "deadline": "2026-11-20",
-      "ai_reason": "국립극장 마당놀이 지역 순회공연을 위한 공연장 및 공연예술기관 공모로 신청 주체와 기간이 명확함.",
-      "ai_confidence": 0.95,
-      "sent_at": "2026-11-16 13:17:25",
-      "votes": {}
-    },
     "-5198533799:961": {
       "key": "u:daa951036cc257cd806a",
       "site_id": "momo365_net_128bd4",
