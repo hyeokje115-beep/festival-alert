@@ -1,31 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01 21:34:33",
+  "updated_at": "2027-01-01 22:12:25",
   "alerts": {
-    "-5198533799:968": {
-      "key": "u:131c7dd9173a962f44f7",
-      "site_id": "culture_go_kr_42d609",
-      "site_name": "누려요 문화혜택 문화지원사업 캘린더(목록)",
-      "title": "[작가 공모 🔥] 아트센터예술의시간 「아티스트 프롤로그 2027 작가 공모」 ~11월 22일(일), 23:59(KST)까지 지원대상 예술인",
-      "url": "https://www.culture.go.kr/portal/cltBnf/cltSup/view.do?viewTp=3&rcrtSn=255827&indRow=45&menuNo=200104&yearmonth=&weekju=&selectType=&sWord=",
-      "deadline": "2026-11-22",
-      "ai_reason": "아트센터예술의시간 작가 공모로 예술인을 대상으로 하며 11월 22일까지 접수함이 명시됨.",
-      "ai_confidence": 0.75,
-      "sent_at": "2026-11-17 15:04:47",
-      "votes": {}
-    },
-    "-5198533799:969": {
-      "key": "u:197ed7cd356bc72f28b3",
-      "site_id": "ncas_or_kr_4207b8",
-      "site_name": "국립아시아문화전당_공모",
-      "title": "&lt;K-arts on the GO&gt; 2027년 제 1차 공모 개최(11/16~11/23) 상세보기",
-      "url": "https://k-go.or.kr/notice/gn2NVps9",
-      "deadline": "2026-11-23",
-      "ai_reason": "공연예술 및 시각예술 분야 예술가 대상 공모로 접수 기간이 명시되어 있음.",
-      "ai_confidence": 0.95,
-      "sent_at": "2026-11-17 15:04:48",
-      "votes": {}
-    },
     "-5198533799:972": {
       "key": "u:3d8339fed8c0b8101ae9",
       "site_id": "momo365_net_128bd4",
