@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01 22:12:25",
+  "updated_at": "2027-01-02 02:08:13",
   "alerts": {
-    "-5198533799:972": {
-      "key": "u:3d8339fed8c0b8101ae9",
-      "site_id": "momo365_net_128bd4",
-      "site_name": "지원정보 조회 문화사업지원플랫폼 모모365",
-      "title": "<2027년 갤러리 活 상반기 전시 참여작가 모집>",
-      "url": "https://www.momo365.net/Support?cd=support&ViewType=detail&seq=179710",
-      "deadline": "2026-11-24",
-      "ai_reason": "한우리정보문화센터 갤러리 活 상반기 전시 참여작가 모집 공고로 접수 기간이 명시되어 있음.",
-      "ai_confidence": 0.95,
-      "sent_at": "2026-11-17 22:51:13",
-      "votes": {}
-    },
     "-5198533799:974": {
       "key": "u:891f488122273b243443",
       "site_id": "ncas_or_kr_4207b8",
@@ -2940,6 +2928,78 @@
       "ai_reason": "전시콘텐츠 모집 공고로 예술인을 대상으로 하는 공모 성격이 명확함.",
       "ai_confidence": 0.75,
       "sent_at": "2027-01-01 02:11:13",
+      "votes": {}
+    },
+    "-5198533799:1343": {
+      "key": "u:bbd6ff2efbca2a664cc3",
+      "site_id": "culture_go_kr_42d609",
+      "site_name": "누려요 문화혜택 문화지원사업 캘린더(목록)",
+      "title": "2027년도 대구문화예술지원사업 공모 공고 지원대상 예술인,기업·단체",
+      "url": "https://www.culture.go.kr/portal/cltBnf/cltSup/view.do?viewTp=3&rcrtSn=257881&indRow=8&menuNo=200104&yearmonth=&weekju=&selectType=&sWord=",
+      "deadline": "2027-01-04",
+      "ai_reason": "대구문화예술진흥원의 2027년도 문화예술지원사업 공모로, 예술인 및 단체를 대상으로 하는 지원사업 신청 공고임.",
+      "ai_confidence": 0.95,
+      "sent_at": "2027-01-02 02:08:08",
+      "votes": {}
+    },
+    "-5198533799:1344": {
+      "key": "u:10bb7217c72d542e267f",
+      "site_id": "momo365_net_128bd4",
+      "site_name": "",
+      "title": "2027년 공연예술 지역유통 지원사업 공모",
+      "url": "https://www.momo365.net/Support?cd=support&ViewType=detail&seq=178854",
+      "deadline": "2027-01-07",
+      "ai_reason": "",
+      "ai_confidence": null,
+      "sent_at": "2027-01-02 02:08:09",
+      "votes": {}
+    },
+    "-5198533799:1345": {
+      "key": "u:a4b30e4f42c431af2136",
+      "site_id": "thearts_arko_or_kr_077764",
+      "site_name": "",
+      "title": "아트누리 예술경영지원센터 연극 뮤지컬 무용 + 2027년 문화예술 전국 유통지원 통합 공모 안내 2026.10.26 - 2027.01.07 전국 전체",
+      "url": "https://artnuri.or.kr/crawler/info/view.do?seNo=001&key=2301170002&docid=GOKAMS_NEWS_20261027043307001",
+      "deadline": "2027-01-07",
+      "ai_reason": "",
+      "ai_confidence": null,
+      "sent_at": "2027-01-02 02:08:10",
+      "votes": {}
+    },
+    "-5198533799:1346": {
+      "key": "u:26ed00ab7c1073dda34b",
+      "site_id": "thearts_arko_or_kr_077764",
+      "site_name": "",
+      "title": "아트누리 예술경영지원센터 연극 뮤지컬 무용 + 2027년 대표공연 콘텐츠 지역유통 지원사업 공모 2026.10.26 - 2027.01.07 전국 전체",
+      "url": "https://artnuri.or.kr/crawler/info/view.do?seNo=001&key=2301170002&docid=GOKAMS_APPLY_20261027043256001",
+      "deadline": "2027-01-07",
+      "ai_reason": "",
+      "ai_confidence": null,
+      "sent_at": "2027-01-02 02:08:11",
+      "votes": {}
+    },
+    "-5198533799:1347": {
+      "key": "u:754d4f09b045e980f07b",
+      "site_id": "thearts_arko_or_kr_077764",
+      "site_name": "",
+      "title": "아트누리 예술경영지원센터 연극 뮤지컬 무용 + 2027년 공연예술 지역유통 지원사업 공모 2026.10.26 - 2027.01.07 전국 전체",
+      "url": "https://artnuri.or.kr/crawler/info/view.do?seNo=001&key=2301170002&docid=GOKAMS_APPLY_20261027043257001",
+      "deadline": "2027-01-07",
+      "ai_reason": "",
+      "ai_confidence": null,
+      "sent_at": "2027-01-02 02:08:12",
+      "votes": {}
+    },
+    "-5198533799:1348": {
+      "key": "u:87ca7bc2ab1f45576179",
+      "site_id": "thearts_arko_or_kr_e4c473",
+      "site_name": "아르코 통합플랫폼 공모",
+      "title": "아트누리 예술경영지원센터 전체 2027년 공연예술 지역유통 지원사업 공모 변경 공고 2026.10.26 - 2027.01.07 전국 전체",
+      "url": "https://artnuri.or.kr/crawler/info/view.do?seNo=001&key=2301170002&docid=GOKAMS_APPLY_20261120043659002",
+      "deadline": "2027-01-07",
+      "ai_reason": "공연예술 지역유통 지원사업 공모로 공연단체 및 시설을 대상으로 하며 접수 기간이 명시되어 있음.",
+      "ai_confidence": 0.95,
+      "sent_at": "2027-01-02 02:08:13",
       "votes": {}
     }
   },
